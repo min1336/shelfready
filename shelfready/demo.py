@@ -6,11 +6,10 @@ can run with one command.
 
 from __future__ import annotations
 
-import json
 import time
 from typing import Any
 
-from . import api, claims as claimlib, labels, rulepacks
+from . import api, claims as claimlib, labels
 from .models import Formulation
 
 RESET = "\033[0m"

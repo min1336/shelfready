@@ -22,10 +22,6 @@ DATA_DIR = Path(__file__).resolve().parent / "data"
 BEAM_WIDTH = 4
 
 
-def _load(name: str) -> list[dict[str, Any]]:
-    return json.loads((DATA_DIR / name).read_text(encoding="utf-8"))[name.split(".")[0].rstrip("s")]
-
-
 def _substitutions() -> list[dict[str, Any]]:
     return json.loads((DATA_DIR / "substitutions.json").read_text(encoding="utf-8"))
 
