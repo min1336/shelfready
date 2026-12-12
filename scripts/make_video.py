@@ -38,8 +38,13 @@ YELLOW = (255, 209, 102)
 GREY = (110, 128, 120)
 
 
-def run(args: list[str]) -> str:
-    env = dict(os.environ, PYTHONPATH=str(ROOT), FORCE_COLOR="0", SHELFREADY_OFFLINE="1")
+def run(args: list[str], *, offline: bool = True, extra_env: dict[str, str] | None = None) -> str:
+    env = dict(os.environ, PYTHONPATH=str(ROOT), FORCE_COLOR="0")
+    if offline:
+        env["SHELFREADY_OFFLINE"] = "1"
+    else:
+        env.pop("SHELFREADY_OFFLINE", None)
+    env.update(extra_env or {})
     proc = subprocess.run([sys.executable, "-m", "shelfready", *args], cwd=ROOT, env=env, capture_output=True, text=True)
     return (proc.stdout or proc.stderr).strip("\n")
 
@@ -55,14 +60,20 @@ def text(draw: ImageDraw.ImageDraw, xy, content, font, fill=INK, spacing=8):
     draw.multiline_text(xy, content, font=font, fill=fill, spacing=spacing)
 
 
-def terminal_frame(lines: list[tuple[str, tuple[int, int, int]]], title: str = "shelfready — zsh", cursor: bool = True) -> Image.Image:
+def terminal_frame(
+    lines: list[tuple[str, tuple[int, int, int]]],
+    title: str = "shelfready — zsh",
+    cursor: bool = True,
+    font_size: int = 14,
+    line_height: int = 19,
+) -> Image.Image:
     import textwrap
 
     img = Image.new("RGB", (W, H), BG)
     background(img)
     draw = ImageDraw.Draw(img)
     margin = 46
-    mono = ImageFont.truetype(F_MONO, 14)
+    mono = ImageFont.truetype(F_MONO, font_size)
 
     wrapped: list[tuple[str, tuple[int, int, int]]] = []
     for content, color in lines:
@@ -70,7 +81,7 @@ def terminal_frame(lines: list[tuple[str, tuple[int, int, int]]], title: str = "
         chunks = textwrap.wrap(content, width=118, subsequent_indent=" " * (indent + 6), break_long_words=False) or [""]
         wrapped.extend((chunk, color) for chunk in chunks)
 
-    body_height = len(wrapped) * 19
+    body_height = len(wrapped) * line_height
     window_bottom = min(H - 40, max(240, 100 + body_height + 36))
     draw.rounded_rectangle([margin, 40, W - margin, window_bottom], radius=14, fill=TERM_BG, outline=(35, 51, 43), width=1)
     draw.rounded_rectangle([margin, 40, W - margin, 78], radius=14, fill=(16, 27, 22))
@@ -82,7 +93,7 @@ def terminal_frame(lines: list[tuple[str, tuple[int, int, int]]], title: str = "
     y = 100
     for chunk, color in wrapped:
         draw.text((margin + 24, y), chunk, font=mono, fill=color)
-        y += 19
+        y += line_height
     if cursor:
         cy = min(y, window_bottom - 26)
         draw.rectangle([margin + 24, cy + 2, margin + 33, cy + 16], fill=MINT)
@@ -209,11 +220,21 @@ def write_frames() -> int:
     scenes.append(frames)
 
     # 6. wellknown
-    discovery = run(["discover", "OCR a scanned supplier specification sheet"])
-    discovery_rows = lines_from(discovery, "python -m shelfready discover 'OCR a scanned supplier specification sheet'")
-    discovery_shown = discovery_rows[:18]
-    frames = [terminal_frame(discovery_shown[:k], "shelfready — discover a capability it lacks") for k in range(4, len(discovery_shown) + 1)]
-    frames += [terminal_frame(discovery_shown, "shelfready — discover a capability it lacks")] * 40
+    discovery = run(
+        ["discover", "OCR a scanned supplier specification sheet", "--probe"],
+        offline=False,
+        extra_env={"SHELFREADY_DISCOVER_TIMEOUT": "25"},
+    )
+    capture = ROOT / "demo" / "discovery-capture.txt"
+    if ("unreachable" in discovery or "unavailable" in discovery) and capture.exists():
+        discovery = capture.read_text(encoding="utf-8").strip()
+    discovery_rows = lines_from(discovery, "python -m shelfready discover 'OCR a scanned supplier specification sheet' --probe")
+    discovery_shown = discovery_rows
+    frames = [
+        terminal_frame(discovery_shown[:k], "shelfready — discover a capability it lacks", font_size=13, line_height=17)
+        for k in range(4, len(discovery_shown) + 1)
+    ]
+    frames += [terminal_frame(discovery_shown, "shelfready — discover a capability it lacks", font_size=13, line_height=17)] * 40
     scenes.append(frames)
 
     # 7. close

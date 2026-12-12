@@ -1,0 +1,20 @@
+need: OCR a scanned supplier specification sheet
+index: https://wellknown.network/api/v1/resolve
+
+  Image & Scanned PDF to Text (OCR)  [image-scanned-pdf-to-text-ocr]  status=live  score=0.4668
+    OCR text from images, screenshots and scanned PDFs in 41 languages, with line positions.
+    last ok: 2026-12-10T22:28:02.029Z  callable=unknown
+  Bulk OCR: Image & Scanned PDF to Text from CSV or Google Sheet  [bulk-ocr-image-scanned-pdf-to-text-from-csv-or-g]  status=live  score=0.4574
+    OCR every image and scanned PDF linked in an Apify dataset, CSV, Excel or Google Sheet, keeping...
+    last ok: 2026-12-10T18:32:46.194Z  callable=unknown
+  verified-ocr  [verified-ocr]  status=live  score=0.4567
+    Invoice, receipt & bank statement OCR with Decimal math audit and ready-to-import Xero CSV.
+    last ok: 2026-12-11T14:23:45.004Z  callable=unknown
+
+recommendation: null
+probe: {
+  "ok": false,
+  "status": 401,
+  "error": "Missing or invalid access token. Pass an Apify API token in the Authorization: Bearer <token> header. Create one at https://console.apify.com/settings/integrations?createApiToken=true&for=MCP and copy it right away; it is shown only once."
+}
+decision: needs_auth — The endpoint answered the MCP handshake with 401: it is real and reachable, but needs the provider's own API token, so this run records it and keeps the built-in path.

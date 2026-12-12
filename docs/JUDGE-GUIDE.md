@@ -37,7 +37,7 @@ Look for the parts that are hard, not the parts that are shiny:
 * **Search that is scored by the verifier** — `reformulate` proposes a recipe change only after re-running the full verification on it.
 * **Evidence chain** — tamper with a record and `verify-record` fails; change a rule pack and old records fail. Test: `test_record_verifies_and_detects_tampering`.
 * **MCP surface** — 11 tools over protocol `2025-06-18`; `test_mcp_handshake` drives the real handler.
-* **Wellknown** — a live HTTP integration with a fallback path: `python -m shelfready discover "OCR a scanned supplier specification sheet"`.
+* **Wellknown** — a live HTTP integration with a fallback path and a real handshake probe: `python -m shelfready discover "OCR a scanned supplier specification sheet" --probe` (index `resolve` → candidate → `initialize` probe → decision; a 401 is reported as `needs_auth`, not hidden).
 
 ### 4. Originality
 

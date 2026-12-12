@@ -190,7 +190,11 @@ def cmd_discover(args: argparse.Namespace) -> int:
         print(f"    {candidate['summary']}")
         callable_text = {True: "yes", False: "no", None: "unknown"}.get(candidate["callable"], "unknown")
         print(f"    last ok: {candidate['last_ok_at']}  callable={callable_text}")
-    print("\nrecommendation:", json.dumps(result["recommendation"], indent=2))
+    recommendation = result["recommendation"]
+    if recommendation:
+        print("\nrecommendation:", json.dumps(recommendation, indent=2))
+    else:
+        print("\nrecommendation: none ranked; using the first live candidate that exposes an endpoint")
     if result.get("probe"):
         print("probe:", json.dumps(result["probe"], indent=2))
     print("decision:", result["decision"]["use"], "—", result["decision"]["reason"])

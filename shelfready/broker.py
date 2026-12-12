@@ -167,8 +167,19 @@ def _search_as_resolve(need: str, limit: int, timeout: float) -> dict[str, Any]:
     }
 
 
-def discover(need: str, *, limit: int = 3, timeout: float = 8.0, probe_endpoint: bool = False) -> dict[str, Any]:
+def discover(
+    need: str,
+    *,
+    limit: int = 3,
+    timeout: float | None = None,
+    probe_endpoint: bool = False,
+) -> dict[str, Any]:
     need = need.strip()
+    if timeout is None:
+        try:
+            timeout = float(os.environ.get("SHELFREADY_DISCOVER_TIMEOUT", "8"))
+        except ValueError:
+            timeout = 8.0
     cache_key = f"{need}|{limit}"
     now = time.time()
     if cache_key in _cache and now - _cache[cache_key][0] < CACHE_TTL:

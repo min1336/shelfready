@@ -16,7 +16,7 @@ python -m shelfready demo --slow
 | 4 | Three labels from one recipe, with the reason per line | This is what "multi-market" actually means |
 | 5 | Smallest recipe change: +2 g chicory fibre, whey → pea | Search that is scored by the verifier |
 | 6 | Re-verify: US pass, EU/UK pass with advisories; record issued | Proof, not a promise |
-| 7 | Wellknown: which OCR tool is alive, and why we did not call it | Discovery with evidence and an honest fallback |
+| 7 | Wellknown: which OCR tool is alive, a 401 from its handshake, and why we did not call it | Discovery with evidence and an honest fallback |
 
 ## B. The review desk (for a live demo)
 
