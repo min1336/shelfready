@@ -1,0 +1,22 @@
+{
+  "version": "2026.12",
+  "note": "Canonical allergen identifiers used across markets. 'us_major' marks the nine US major food allergens (FALCPA + FASTER Act). 'eu_annex_ii' marks the fourteen allergens of Regulation (EU) No 1169/2011 Annex II (retained in UK law). Some identifiers need a detail term (the specific cereal, nut, fish or crustacean) because both EU and US rules require the species to be named.",
+  "allergens":[
+    {"id":"gluten_cereal","us_major":false,"eu_annex_ii":true,"us_note":"Only 'wheat' is a US major allergen; oats, rye and barley are not, although a gluten-free claim is still restricted.","display":{"us":"Wheat","eu":"cereal containing gluten","uk":"cereal containing gluten"}},
+    {"id":"crustacean","us_major":true,"eu_annex_ii":true,"display":{"us":"Crustacean shellfish","eu":"crustaceans","uk":"crustaceans"}},
+    {"id":"egg","us_major":true,"eu_annex_ii":true,"display":{"us":"Egg","eu":"egg","uk":"egg"}},
+    {"id":"fish","us_major":true,"eu_annex_ii":true,"display":{"us":"Fish","eu":"fish","uk":"fish"}},
+    {"id":"peanut","us_major":true,"eu_annex_ii":true,"display":{"us":"Peanut","eu":"peanuts","uk":"peanuts"}},
+    {"id":"soy","us_major":true,"eu_annex_ii":true,"display":{"us":"Soy","eu":"soybeans","uk":"soybeans"}},
+    {"id":"milk","us_major":true,"eu_annex_ii":true,"display":{"us":"Milk","eu":"milk","uk":"milk"}},
+    {"id":"tree_nut","us_major":true,"eu_annex_ii":true,"display":{"us":"Tree nuts","eu":"nuts","uk":"nuts"}},
+    {"id":"celery","us_major":false,"eu_annex_ii":true,"display":{"us":"Celery","eu":"celery","uk":"celery"}},
+    {"id":"mustard","us_major":false,"eu_annex_ii":true,"display":{"us":"Mustard","eu":"mustard","uk":"mustard"}},
+    {"id":"sesame","us_major":true,"eu_annex_ii":true,"display":{"us":"Sesame","eu":"sesame","uk":"sesame"}},
+    {"id":"sulphites","us_major":false,"eu_annex_ii":true,"threshold_mg_per_kg":10,"display":{"us":"Sulphites","eu":"sulphur dioxide/sulphites","uk":"sulphur dioxide/sulphites"}},
+    {"id":"lupin","us_major":false,"eu_annex_ii":true,"display":{"us":"Lupin","eu":"lupin","uk":"lupin"}},
+    {"id":"mollusc","us_major":false,"eu_annex_ii":true,"display":{"us":"Molluscs","eu":"molluscs","uk":"molluscs"}}
+  ],
+  "eu_annex_ii_reference": "Regulation (EU) No 1169/2011, Annex II (substances causing allergies or intolerances).",
+  "us_reference": "21 CFR 101.4(a)(1) and section 201(qq) of the FD&C Act as amended by FALCPA and the FASTER Act (sesame, effective 1 January 2023)."
+}

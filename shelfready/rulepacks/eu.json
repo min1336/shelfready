@@ -1,0 +1,57 @@
+{
+  "market": "eu",
+  "version": "2026.12",
+  "title": "European Union — Food Information to Consumers",
+  "authority": "Regulation (EU) No 1169/2011 (FIC); Regulation (EC) No 1924/2006 (claims)",
+  "language": "en",
+  "language_note": "Art. 15: mandatory particulars must appear in a language easily understood by consumers in the member state of sale. This draft is English; a member-state language version is required before sale (advisory finding).",
+  "nutrition_basis": "per_100g",
+  "serving": null,
+  "nutrition_rows": ["energy", "fat", "saturates", "carbohydrate", "sugars", "polyols", "fibre", "protein", "salt"],
+  "nrv": {
+    "vitamin_a_ug": 800, "vitamin_d_ug": 5, "vitamin_e_mg": 12, "vitamin_k_ug": 75, "vitamin_c_mg": 80,
+    "thiamin_mg": 1.1, "riboflavin_mg": 1.4, "niacin_mg": 16, "vitamin_b6_mg": 1.4, "folate_ug": 200,
+    "vitamin_b12_ug": 2.5, "biotin_ug": 50, "pantothenic_acid_mg": 6, "calcium_mg": 800, "phosphorus_mg": 700,
+    "magnesium_mg": 375, "iron_mg": 14, "zinc_mg": 10, "copper_mg": 1, "manganese_mg": 2, "selenium_ug": 55,
+    "chromium_ug": 40, "molybdenum_ug": 50, "iodine_ug": 150, "potassium_mg": 2000, "chloride_mg": 800
+  },
+  "nrv_citation": "Regulation (EU) No 1169/2011, Annex XIII (vitamins and minerals) and Annex XIV (reference intakes for energy and macronutrients).",
+  "claims": [
+    {"id":"eu.high_fibre","text":"High fibre","synonyms":["high fiber","rich in fibre","rich in fiber"],"basis":"per_100g","nutrient":"fibre_g","op":">=","threshold":6.0,"citation":"Regulation (EC) No 1924/2006, Annex — 'HIGH FIBRE': the product contains at least 6 g of fibre per 100 g."},
+    {"id":"eu.source_fibre","text":"Source of fibre","synonyms":["source of fiber","contains fibre"],"basis":"per_100g","nutrient":"fibre_g","op":">=","threshold":3.0,"citation":"Regulation (EC) No 1924/2006, Annex — 'SOURCE OF FIBRE': at least 3 g of fibre per 100 g."},
+    {"id":"eu.high_protein","text":"High protein","synonyms":["rich in protein"],"basis":"energy_pct","nutrient":"protein_g","op":">=","threshold":20.0,"citation":"Regulation (EC) No 1924/2006, Annex — 'HIGH PROTEIN': at least 20% of the energy value of the food is provided by protein."},
+    {"id":"eu.source_protein","text":"Source of protein","synonyms":["contains protein"],"basis":"energy_pct","nutrient":"protein_g","op":">=","threshold":12.0,"citation":"Regulation (EC) No 1924/2006, Annex — 'SOURCE OF PROTEIN': at least 12% of the energy value of the food is provided by protein."},
+    {"id":"eu.low_sugar","text":"Low sugar","synonyms":["low in sugar","low sugars"],"basis":"per_100g","nutrient":"sugars_g","op":"<=","threshold":5.0,"citation":"Regulation (EC) No 1924/2006, Annex — 'LOW SUGARS': no more than 5 g of sugars per 100 g for solids."},
+    {"id":"eu.sugar_free","text":"Sugar free","synonyms":["no sugar","zero sugar","sugar-free"],"basis":"per_100g","nutrient":"sugars_g","op":"<=","threshold":0.5,"citation":"Regulation (EC) No 1924/2006, Annex — 'SUGARS-FREE': no more than 0.5 g of sugars per 100 g."},
+    {"id":"eu.no_added_sugar","text":"No added sugar","synonyms":["no added sugars","without added sugar"],"basis":"absolute","nutrient":"added_sugars_g","op":"==","threshold":0,"citation":"Regulation (EC) No 1924/2006, Annex — 'NO ADDED SUGARS': no added mono- or disaccharides. Where sugars occur naturally, the label must also state 'contains naturally occurring sugars'."},
+    {"id":"eu.low_fat","text":"Low fat","synonyms":["low in fat"],"basis":"per_100g","nutrient":"fat_g","op":"<=","threshold":3.0,"citation":"Regulation (EC) No 1924/2006, Annex — 'LOW FAT': no more than 3 g of fat per 100 g for solids."},
+    {"id":"eu.fat_free","text":"Fat free","synonyms":["no fat","fat-free"],"basis":"per_100g","nutrient":"fat_g","op":"<=","threshold":0.5,"citation":"Regulation (EC) No 1924/2006, Annex — 'FAT-FREE': no more than 0.5 g of fat per 100 g."},
+    {"id":"eu.low_salt","text":"Low salt","synonyms":["low sodium","low in salt"],"basis":"per_100g","nutrient":"salt_g","op":"<=","threshold":0.3,"citation":"Regulation (EC) No 1924/2006, Annex — 'LOW SODIUM/SALT': no more than 0.12 g of sodium or 0.3 g of salt per 100 g."},
+    {"id":"eu.salt_free","text":"Salt free","synonyms":["no salt","sodium free"],"basis":"per_100g","nutrient":"salt_g","op":"<=","threshold":0.0125,"citation":"Regulation (EC) No 1924/2006, Annex — 'SODIUM-FREE or SALT-FREE': no more than 0.005 g of sodium, or 0.0125 g of salt, per 100 g."},
+    {"id":"eu.gluten_free","text":"Gluten free","synonyms":["no gluten","gluten-free"],"status":"unverified","requires":"'Gluten-free' requires the finished product to contain no more than 20 mg/kg gluten, which needs a supplier certificate and a laboratory result per lot (Commission Implementing Regulation (EU) No 828/2014).","citation":"Commission Implementing Regulation (EU) No 828/2014, Art. 3."},
+    {"id":"eu.source_omega3","text":"Source of omega-3","synonyms":["high omega-3","rich in omega 3"],"status":"unverified","requires":"An omega-3 claim requires a declared amount of alpha-linolenic acid (at least 0.3 g per 100 g for 'source of omega-3'). The formulation carries no fatty-acid profile, so the claim cannot be checked.","citation":"Regulation (EC) No 1924/2006, Annex — 'SOURCE OF OMEGA-3 FATTY ACIDS'."}
+  ],
+  "unsupported_claim_terms": ["natural", "superfood", "clean", "detox", "wholesome", "artisan"],
+  "required_fields": [
+    {"id":"product_name","label":"Name of the food","citation":"FIC Art. 9(1)(a)","severity":"critical"},
+    {"id":"ingredient_list","label":"List of ingredients in descending order of weight","citation":"FIC Art. 18(1) and Annex VII","severity":"critical"},
+    {"id":"allergen_emphasis","label":"Allergens emphasised within the ingredient list","citation":"FIC Art. 21(1) and Annex II","severity":"critical"},
+    {"id":"quid","label":"Quantitative ingredient declaration (QUID) for ingredients in the name","citation":"FIC Art. 22 and Annex VIII","severity":"major"},
+    {"id":"net_quantity","label":"Net quantity","citation":"FIC Art. 23 and Annex IX","severity":"critical"},
+    {"id":"best_before","label":"Date of minimum durability ('best before')","citation":"FIC Art. 24 and Annex X","severity":"major"},
+    {"id":"storage","label":"Storage conditions or conditions of use","citation":"FIC Art. 25","severity":"minor"},
+    {"id":"business_name","label":"Name or business name and address of the food business operator","citation":"FIC Art. 9(1)(h)","severity":"critical"},
+    {"id":"country_of_origin","label":"Country of origin where failure to indicate it would mislead","citation":"FIC Art. 26","severity":"major"},
+    {"id":"nutrition_declaration","label":"Nutrition declaration per 100 g","citation":"FIC Art. 30 and Annex V","severity":"critical"},
+    {"id":"language","label":"Mandatory particulars in the language of the member state of sale","citation":"FIC Art. 15","severity":"advisory"}
+  ],
+  "citations": {
+    "ingredient_order": "FIC Art. 18(1) — ingredients listed in descending order of weight as recorded at the time of their use in the manufacture",
+    "allergen_emphasis": "FIC Art. 21(1) — Annex II substances must be emphasised through a typeset that clearly distinguishes it, for example by font, style or background colour",
+    "nutrition_rounding": "FIC Annex V and the EU guidance on the expression of nutrition values: energy to 1 kJ/kcal, macronutrients to 0.1 g, salt to 0.01 g",
+    "salt": "FIC Annex I — salt = sodium × 2.5",
+    "energy_factors": "FIC Annex XIV — carbohydrate 4 kcal/g, protein 4 kcal/g, fat 9 kcal/g, fibre 2 kcal/g, polyols 2.4 kcal/g (erythritol 0 kcal/g)",
+    "quid": "FIC Art. 22 — QUID is required where an ingredient appears in the name of the food",
+    "claims": "Regulation (EC) No 1924/2006 (as amended) — Annex, nutrition claims and conditions of use"
+  }
+}

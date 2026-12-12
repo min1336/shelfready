@@ -1,0 +1,73 @@
+{
+  "product": {
+    "name": "Smoky Lentil Soup",
+    "brand": "Fernhill Foods",
+    "category": "soup",
+    "serving_grams": 300,
+    "serving_description": "1/2 carton",
+    "servings_per_package": 2,
+    "package_grams": 600,
+    "claims": [
+      "High protein",
+      "Source of fibre",
+      "Low fat"
+    ],
+    "may_contain": [],
+    "business_name": "Fernhill Foods Ltd",
+    "business_address": "Unit 4, 12 Mill Lane, Manchester M4 6AZ, United Kingdom",
+    "addresses": {
+      "us": "Fernhill Foods Inc., 2200 Harbor Street, Oakland, CA 94607, United States",
+      "eu": "Fernhill Foods Europe BV, Keizersgracht 120, 1015 CW Amsterdam, Netherlands",
+      "uk": "Unit 4, 12 Mill Lane, Manchester M4 6AZ, United Kingdom"
+    },
+    "storage": "Once opened, keep refrigerated and use within 3 days.",
+    "best_before": "Best before: see carton",
+    "origin": "Made in the United Kingdom"
+  },
+  "ingredients": [
+    {
+      "id": "water",
+      "grams": 511.4
+    },
+    {
+      "id": "lentil_red_dry",
+      "grams": 67.1
+    },
+    {
+      "id": "tomato_paste",
+      "grams": 38.4
+    },
+    {
+      "id": "onion_powder",
+      "grams": 9.6
+    },
+    {
+      "id": "celery_powder",
+      "grams": 4.8
+    },
+    {
+      "id": "olive_oil",
+      "grams": 9.6
+    },
+    {
+      "id": "spice_blend",
+      "grams": 3.2
+    },
+    {
+      "id": "fish_sauce",
+      "grams": 4.0
+    },
+    {
+      "id": "mustard_powder",
+      "grams": 1.6
+    },
+    {
+      "id": "salt",
+      "grams": 1.9
+    }
+  ],
+  "process": {
+    "moisture_loss_pct": 8.0
+  },
+  "evidence": {}
+}

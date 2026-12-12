@@ -1,0 +1,39 @@
+{
+  "name": "ShelfReady",
+  "description": "Multi-market food label compliance verifier: drafts and verifies US, EU and UK labels from a recipe, cites the provision behind every finding, searches the smallest lawful reformulation, and issues a tamper-evident record.",
+  "version": "1.0.0",
+  "protocols": ["mcp"],
+  "mcp": {
+    "transport": "stdio",
+    "command": "python",
+    "args": ["-m", "shelfready", "mcp"],
+    "protocolVersion": "2025-06-18",
+    "tools": [
+      "list_samples",
+      "verify_labels",
+      "draft_label",
+      "compute_nutrition",
+      "translate_claims",
+      "reformulate",
+      "diff_labels",
+      "describe_rulepack",
+      "export_record",
+      "check_record",
+      "discover_capability"
+    ]
+  },
+  "capabilities": [
+    "food labelling compliance",
+    "nutrition calculation",
+    "allergen declaration",
+    "nutrition and health claim substantiation",
+    "recipe reformulation",
+    "audit record"
+  ],
+  "keywords": ["food", "label", "compliance", "FDA", "FIC", "allergen", "nutrition", "MCP", "deterministic-verification"],
+  "homepage": "<deployment URL>",
+  "repository": "<public GitHub repository>",
+  "license": "MIT",
+  "publisher": {"name": "김민혁", "handle": "@kimminhyeog44"},
+  "pricing": {"model": "free", "note": "Demo instance is free; commercial use replaces reference composition with supplier data."}
+}

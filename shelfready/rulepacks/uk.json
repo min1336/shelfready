@@ -1,0 +1,52 @@
+{
+  "market": "uk",
+  "version": "2026.12",
+  "title": "United Kingdom — Food Information Regulations",
+  "authority": "The Food Information Regulations 2014 (as amended); retained FIC; Food Information (Amendment) Regulations 2019 ('Natasha's Law')",
+  "language": "en",
+  "language_note": "UK labels are in English. The address of the UK food business operator or UK importer must be on the label.",
+  "nutrition_basis": "per_100g",
+  "serving": null,
+  "nutrition_rows": ["energy", "fat", "saturates", "carbohydrate", "sugars", "polyols", "fibre", "protein", "salt"],
+  "nrv": {
+    "vitamin_a_ug": 800, "vitamin_d_ug": 5, "vitamin_e_mg": 12, "vitamin_k_ug": 75, "vitamin_c_mg": 80,
+    "thiamin_mg": 1.1, "riboflavin_mg": 1.4, "niacin_mg": 16, "vitamin_b6_mg": 1.4, "folate_ug": 200,
+    "vitamin_b12_ug": 2.5, "biotin_ug": 50, "pantothenic_acid_mg": 6, "calcium_mg": 800, "phosphorus_mg": 700,
+    "magnesium_mg": 375, "iron_mg": 14, "zinc_mg": 10, "copper_mg": 1, "manganese_mg": 2, "selenium_ug": 55,
+    "chromium_ug": 40, "molybdenum_ug": 50, "iodine_ug": 150, "potassium_mg": 2000, "chloride_mg": 800
+  },
+  "nrv_citation": "Retained Annex XIII of Regulation (EU) No 1169/2011 as applied in Great Britain.",
+  "claims": [
+    {"id":"uk.high_fibre","text":"High fibre","synonyms":["high fiber","rich in fibre"],"basis":"per_100g","nutrient":"fibre_g","op":">=","threshold":6.0,"citation":"Retained Regulation (EC) No 1924/2006, Annex — 'HIGH FIBRE': at least 6 g of fibre per 100 g."},
+    {"id":"uk.source_fibre","text":"Source of fibre","synonyms":["source of fiber"],"basis":"per_100g","nutrient":"fibre_g","op":">=","threshold":3.0,"citation":"Retained Regulation (EC) No 1924/2006, Annex — 'SOURCE OF FIBRE': at least 3 g of fibre per 100 g."},
+    {"id":"uk.high_protein","text":"High protein","synonyms":["rich in protein"],"basis":"energy_pct","nutrient":"protein_g","op":">=","threshold":20.0,"citation":"Retained Regulation (EC) No 1924/2006, Annex — 'HIGH PROTEIN': at least 20% of the energy value is provided by protein."},
+    {"id":"uk.source_protein","text":"Source of protein","synonyms":["contains protein"],"basis":"energy_pct","nutrient":"protein_g","op":">=","threshold":12.0,"citation":"Retained Regulation (EC) No 1924/2006, Annex — 'SOURCE OF PROTEIN': at least 12% of the energy value is provided by protein."},
+    {"id":"uk.low_sugar","text":"Low sugar","synonyms":["low in sugar"],"basis":"per_100g","nutrient":"sugars_g","op":"<=","threshold":5.0,"citation":"Retained Regulation (EC) No 1924/2006, Annex — 'LOW SUGARS': no more than 5 g per 100 g."},
+    {"id":"uk.sugar_free","text":"Sugar free","synonyms":["no sugar"],"basis":"per_100g","nutrient":"sugars_g","op":"<=","threshold":0.5,"citation":"Retained Regulation (EC) No 1924/2006, Annex — 'SUGARS-FREE': no more than 0.5 g per 100 g."},
+    {"id":"uk.no_added_sugar","text":"No added sugar","synonyms":["no added sugars"],"basis":"absolute","nutrient":"added_sugars_g","op":"==","threshold":0,"citation":"Retained Regulation (EC) No 1924/2006, Annex — 'NO ADDED SUGARS': no added mono- or disaccharides."},
+    {"id":"uk.low_fat","text":"Low fat","synonyms":["low in fat"],"basis":"per_100g","nutrient":"fat_g","op":"<=","threshold":3.0,"citation":"Retained Regulation (EC) No 1924/2006, Annex — 'LOW FAT': no more than 3 g per 100 g."},
+    {"id":"uk.low_salt","text":"Low salt","synonyms":["low sodium"],"basis":"per_100g","nutrient":"salt_g","op":"<=","threshold":0.3,"citation":"Retained Regulation (EC) No 1924/2006, Annex — 'LOW SODIUM/SALT': no more than 0.12 g sodium or 0.3 g salt per 100 g."},
+    {"id":"uk.gluten_free","text":"Gluten free","synonyms":["no gluten","gluten-free"],"status":"unverified","requires":"'Gluten-free' requires no more than 20 mg/kg gluten in the finished product, evidenced by a supplier certificate and laboratory results (retained Regulation (EU) No 828/2014).","citation":"Retained Commission Implementing Regulation (EU) No 828/2014, Art. 3."}
+  ],
+  "unsupported_claim_terms": ["natural", "superfood", "clean", "detox", "wholesome", "artisan"],
+  "required_fields": [
+    {"id":"product_name","label":"Name of the food","citation":"FIR 2014, reg. 5 (retained FIC Art. 9)","severity":"critical"},
+    {"id":"ingredient_list","label":"List of ingredients in descending order of weight","citation":"Retained FIC Art. 18","severity":"critical"},
+    {"id":"allergen_emphasis","label":"Allergens emphasised within the ingredient list","citation":"Retained FIC Art. 21 and Annex II","severity":"critical"},
+    {"id":"quid","label":"QUID for ingredients in the name","citation":"Retained FIC Art. 22","severity":"major"},
+    {"id":"net_quantity","label":"Net quantity","citation":"Retained FIC Art. 23","severity":"critical"},
+    {"id":"best_before","label":"Date of minimum durability","citation":"Retained FIC Art. 24","severity":"major"},
+    {"id":"storage","label":"Storage conditions","citation":"Retained FIC Art. 25","severity":"minor"},
+    {"id":"uk_address","label":"UK name and address of the food business operator or importer","citation":"FIR 2014; retained FIC Art. 9(1)(h)","severity":"critical"},
+    {"id":"nutrition_declaration","label":"Nutrition declaration per 100 g","citation":"Retained FIC Art. 30 and Annex V","severity":"critical"},
+    {"id":"ppds_note","label":"For prepacked for direct sale food: name of the food and full ingredient list with allergens emphasised","citation":"Food Information (Amendment) Regulations 2019 ('Natasha's Law')","severity":"advisory"}
+  ],
+  "citations": {
+    "ingredient_order": "Retained FIC Art. 18(1) — descending order of weight",
+    "allergen_emphasis": "Retained FIC Art. 21(1) — emphasis (bold, capitals, underline or background colour)",
+    "nutrition_rounding": "Retained FIC Annex V and retained EU guidance: energy 1 kJ/kcal, macronutrients 0.1 g, salt 0.01 g",
+    "salt": "Retained FIC Annex I — salt = sodium × 2.5",
+    "quid": "Retained FIC Art. 22",
+    "address": "A UK address is required after the UK left the EU; an EU-only address is not sufficient."
+  }
+}

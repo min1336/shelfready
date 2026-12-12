@@ -1,0 +1,20 @@
+{
+  "note": "Optional additions the reformulation search can consider. Amounts are bounded so a suggestion stays within what a product developer would accept without a full trial.",
+  "additions": [
+    {
+      "id": "chicory_inulin",
+      "grams": [1.0, 2.0, 3.0],
+      "note": "Brings 90 g fibre per 100 g with no allergen and a neutral taste; above about 3 g per serving it can affect digestion."
+    },
+    {
+      "id": "pea_protein_isolate",
+      "grams": [2.0],
+      "note": "Raises protein without adding an allergen."
+    },
+    {
+      "id": "oat_flour",
+      "grams": [2.0],
+      "note": "Raises fibre and body; brings oats (gluten) into the declaration."
+    }
+  ]
+}

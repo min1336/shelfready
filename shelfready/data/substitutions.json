@@ -1,0 +1,68 @@
+[
+  {
+    "from": "whey_protein_isolate",
+    "to": "pea_protein_isolate",
+    "preserve": "protein_g",
+    "note": "Removes the milk allergen. Pea protein isolate carries 80 g protein per 100 g against 90 g for whey, so about 1.13 g of pea protein replaces each gram of whey at equal protein."
+  },
+  {
+    "from": "whey_protein_isolate",
+    "to": "soy_protein_isolate",
+    "preserve": "protein_g",
+    "note": "Removes the milk allergen but introduces soy, which is a major allergen in all three markets. Useful only where soy is already present."
+  },
+  {
+    "from": "almond_butter",
+    "to": "sunflower_seeds",
+    "preserve": "fat_g",
+    "note": "Removes the almond (tree nut) allergen. Sunflower seeds are not an allergen in any of the three markets and keep the fat content and the crumb."
+  },
+  {
+    "from": "honey",
+    "to": "erythritol",
+    "preserve": null,
+    "note": "Removes added sugar so that a 'no added sugar' claim becomes possible. Erythritol is a polyol with 0 kcal/g in the EU and is declared separately."
+  },
+  {
+    "from": "cane_sugar",
+    "to": "erythritol",
+    "preserve": null,
+    "note": "Removes added sugar. Watch the polyol declaration and the laxative threshold at high doses."
+  },
+  {
+    "from": "butter",
+    "to": "sunflower_oil",
+    "preserve": "fat_g",
+    "note": "Removes the milk allergen and the saturated fat, at the cost of flavour and structure."
+  },
+  {
+    "from": "soy_lecithin",
+    "to": "sunflower_lecithin",
+    "preserve": null,
+    "note": "Removes the soy allergen. Functionally equivalent as an emulsifier."
+  },
+  {
+    "from": "dried_apricot",
+    "to": "apple_puree",
+    "preserve": null,
+    "note": "Removes the sulphite declaration. Expect a sweeter, wetter product."
+  },
+  {
+    "from": "milk_powder_skim",
+    "to": "oat_flour",
+    "preserve": "protein_g",
+    "note": "Removes the milk allergen; oats bring gluten, so this is only an option where a gluten declaration is acceptable."
+  },
+  {
+    "from": "peanut_butter",
+    "to": "sunflower_seeds",
+    "preserve": "fat_g",
+    "note": "Removes the peanut allergen."
+  },
+  {
+    "from": "sesame_tahini",
+    "to": "sunflower_seeds",
+    "preserve": "fat_g",
+    "note": "Removes the sesame allergen."
+  }
+]

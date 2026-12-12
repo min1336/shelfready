@@ -1,0 +1,34 @@
+{
+  "market": "eu",
+  "rulepack_version": "2026.12",
+  "product_name": "Cocoa Oat Bar",
+  "brand": "Fernhill Foods",
+  "net_quantity": "45 g",
+  "ingredients": "Rolled oats, date paste, whey protein isolate, almond butter, cocoa powder, honey, sunflower oil, soy lecithin, salt.",
+  "claims": ["High fibre", "Source of protein", "Gluten free", "Natural"],
+  "business": {
+    "name": "Fernhill Foods Ltd",
+    "address": "Unit 4, 12 Mill Lane, Manchester M4 6AZ, United Kingdom"
+  },
+  "best_before": "",
+  "storage": "Store in a cool, dry place.",
+  "origin": "Made in the United Kingdom",
+  "may_contain": ["peanuts", "milk"],
+  "allergens": ["milk", "nuts", "soybeans", "cereals containing gluten"],
+  "allergen_statement": null,
+  "quid": {},
+  "nutrition": {
+    "basis": "per_100g",
+    "rows": [
+      { "key": "energy", "label": "Energy", "value": "1,990 kJ / 476 kcal" },
+      { "key": "fat", "label": "Fat", "value": "14.6 g" },
+      { "key": "saturates", "label": "of which saturates", "value": "2.2 g" },
+      { "key": "carbohydrate", "label": "Carbohydrate", "value": "52 g" },
+      { "key": "sugars", "label": "of which sugars", "value": "21 g" },
+      { "key": "fibre", "label": "Fibre", "value": "10.6 g" },
+      { "key": "protein", "label": "Protein", "value": "27 g" },
+      { "key": "salt", "label": "Salt", "value": "0.5 g" }
+    ]
+  },
+  "generated_by": "an LLM, from the brand pack copy, without the recipe"
+}

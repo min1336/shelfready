@@ -1,0 +1,32 @@
+{
+  "product": {
+    "name": "Mango Passion Yogurt",
+    "brand": "Fernhill Foods",
+    "category": "yogurt",
+    "serving_grams": 150,
+    "serving_description": "1 cup",
+    "servings_per_package": 1,
+    "package_grams": 150,
+    "claims": ["High protein", "Low fat", "No added sugar"],
+    "may_contain": [],
+    "business_name": "Fernhill Foods Ltd",
+    "business_address": "Unit 4, 12 Mill Lane, Manchester M4 6AZ, United Kingdom",
+    "addresses": {
+      "us": "Fernhill Foods Inc., 2200 Harbor Street, Oakland, CA 94607, United States",
+      "eu": "Fernhill Foods Europe BV, Keizersgracht 120, 1015 CW Amsterdam, Netherlands",
+      "uk": "Unit 4, 12 Mill Lane, Manchester M4 6AZ, United Kingdom"
+    },
+    "storage": "Keep refrigerated between 2 °C and 6 °C.",
+    "best_before": "Best before: see lid",
+    "origin": "Made in the United Kingdom"
+  },
+  "ingredients": [
+    { "id": "greek_yogurt", "grams": 118.0 },
+    { "id": "mango_puree", "grams": 20.0 },
+    { "id": "passionfruit_puree", "grams": 8.0 },
+    { "id": "cane_sugar", "grams": 3.0 },
+    { "id": "lime_juice", "grams": 1.0 }
+  ],
+  "process": { "moisture_loss_pct": 0 },
+  "evidence": {}
+}

@@ -1,0 +1,517 @@
+{
+  "dataset": {
+    "name": "ShelfReady demo composition table",
+    "version": "2026.12",
+    "updated": "2026-12-12",
+    "sources": [
+      "USDA FoodData Central, SR Legacy and Foundation Foods (reference values, rounded)",
+      "McCance and Widdowson's The Composition of Foods, 7th ed. (reference values, rounded)"
+    ],
+    "note": "Per 100 g of ingredient as used, not per finished product. These are reference approximations kept small enough to audit by hand: they exist so that every number in a verdict can be re-derived. For commercial labelling, replace with supplier specification sheets and certificates of analysis. Values are not a substitute for a laboratory analysis.",
+    "units": {
+      "energy_kcal": "kcal/100 g",
+      "fat_g": "g/100 g",
+      "saturates_g": "g/100 g",
+      "carbohydrate_g": "g/100 g",
+      "sugars_g": "g/100 g",
+      "polyols_g": "g/100 g",
+      "fibre_g": "g/100 g",
+      "protein_g": "g/100 g",
+      "sodium_mg": "mg/100 g",
+      "calcium_mg": "mg/100 g",
+      "iron_mg": "mg/100 g",
+      "potassium_mg": "mg/100 g",
+      "vitamin_d_ug": "ug/100 g",
+      "so2_mg_per_kg": "mg/kg"
+    }
+  },
+  "ingredients": [
+    {
+      "id": "rolled_oats",
+      "label": { "us": "Rolled oats", "eu": "Rolled oats", "uk": "Rolled oats" },
+      "synonyms": ["oats", "oat flakes", "wholegrain oats", "whole grain oats", "porridge oats"],
+      "group": "cereal",
+      "added_sugar": false,
+      "allergens": [{ "id": "gluten_cereal", "detail": "oats" }],
+      "nutrients": { "energy_kcal": 389, "fat_g": 6.9, "saturates_g": 1.2, "carbohydrate_g": 66.3, "sugars_g": 1.0, "polyols_g": 0, "fibre_g": 10.6, "protein_g": 16.9, "sodium_mg": 2, "calcium_mg": 54, "iron_mg": 4.7, "potassium_mg": 429, "vitamin_d_ug": 0 }
+    },
+    {
+      "id": "oat_flour",
+      "label": { "us": "Oat flour", "eu": "Oat flour", "uk": "Oat flour" },
+      "synonyms": ["ground oats", "oat powder"],
+      "group": "cereal",
+      "added_sugar": false,
+      "allergens": [{ "id": "gluten_cereal", "detail": "oats" }],
+      "nutrients": { "energy_kcal": 404, "fat_g": 9.0, "saturates_g": 1.6, "carbohydrate_g": 65.0, "sugars_g": 1.0, "polyols_g": 0, "fibre_g": 10.0, "protein_g": 14.0, "sodium_mg": 3, "calcium_mg": 50, "iron_mg": 4.0, "potassium_mg": 400, "vitamin_d_ug": 0 }
+    },
+    {
+      "id": "wheat_flour",
+      "label": { "us": "Wheat flour", "eu": "Wheat flour", "uk": "Wheat flour" },
+      "synonyms": ["flour", "plain flour", "all-purpose flour", "wholemeal flour"],
+      "group": "cereal",
+      "added_sugar": false,
+      "allergens": [{ "id": "gluten_cereal", "detail": "wheat" }],
+      "nutrients": { "energy_kcal": 364, "fat_g": 1.0, "saturates_g": 0.2, "carbohydrate_g": 76.3, "sugars_g": 0.3, "polyols_g": 0, "fibre_g": 2.7, "protein_g": 10.3, "sodium_mg": 2, "calcium_mg": 15, "iron_mg": 4.6, "potassium_mg": 107, "vitamin_d_ug": 0 }
+    },
+    {
+      "id": "rice_crisp",
+      "label": { "us": "Crisp rice", "eu": "Crisped rice", "uk": "Crisped rice" },
+      "synonyms": ["puffed rice", "rice crisps", "crisped rice"],
+      "group": "cereal",
+      "added_sugar": false,
+      "allergens": [],
+      "nutrients": { "energy_kcal": 383, "fat_g": 0.9, "saturates_g": 0.2, "carbohydrate_g": 86.0, "sugars_g": 0.1, "polyols_g": 0, "fibre_g": 1.5, "protein_g": 7.0, "sodium_mg": 5, "calcium_mg": 10, "iron_mg": 3.0, "potassium_mg": 100, "vitamin_d_ug": 0 }
+    },
+    {
+      "id": "quinoa_flakes",
+      "label": { "us": "Quinoa flakes", "eu": "Quinoa flakes", "uk": "Quinoa flakes" },
+      "synonyms": ["quinoa"],
+      "group": "cereal",
+      "added_sugar": false,
+      "allergens": [],
+      "nutrients": { "energy_kcal": 368, "fat_g": 6.1, "saturates_g": 0.7, "carbohydrate_g": 64.2, "sugars_g": 0, "polyols_g": 0, "fibre_g": 7.0, "protein_g": 14.1, "sodium_mg": 5, "calcium_mg": 47, "iron_mg": 4.6, "potassium_mg": 563, "vitamin_d_ug": 0 }
+    },
+    {
+      "id": "date_paste",
+      "label": { "us": "Date paste", "eu": "Date paste", "uk": "Date paste" },
+      "synonyms": ["dates", "date syrup", "chopped dates"],
+      "group": "fruit",
+      "added_sugar": false,
+      "allergens": [],
+      "nutrients": { "energy_kcal": 282, "fat_g": 0.4, "saturates_g": 0.0, "carbohydrate_g": 75.0, "sugars_g": 66.5, "polyols_g": 0, "fibre_g": 8.0, "protein_g": 2.5, "sodium_mg": 2, "calcium_mg": 39, "iron_mg": 1.0, "potassium_mg": 656, "vitamin_d_ug": 0 }
+    },
+    {
+      "id": "honey",
+      "label": { "us": "Honey", "eu": "Honey", "uk": "Honey" },
+      "synonyms": [],
+      "group": "sweetener",
+      "added_sugar": true,
+      "allergens": [],
+      "nutrients": { "energy_kcal": 304, "fat_g": 0, "saturates_g": 0, "carbohydrate_g": 82.4, "sugars_g": 82.1, "polyols_g": 0, "fibre_g": 0.2, "protein_g": 0.3, "sodium_mg": 4, "calcium_mg": 6, "iron_mg": 0.4, "potassium_mg": 52, "vitamin_d_ug": 0 }
+    },
+    {
+      "id": "cane_sugar",
+      "label": { "us": "Cane sugar", "eu": "Cane sugar", "uk": "Cane sugar" },
+      "synonyms": ["sugar", "white sugar", "sucrose"],
+      "group": "sweetener",
+      "added_sugar": true,
+      "allergens": [],
+      "nutrients": { "energy_kcal": 387, "fat_g": 0, "saturates_g": 0, "carbohydrate_g": 100.0, "sugars_g": 99.8, "polyols_g": 0, "fibre_g": 0, "protein_g": 0, "sodium_mg": 1, "calcium_mg": 1, "iron_mg": 0.1, "potassium_mg": 2, "vitamin_d_ug": 0 }
+    },
+    {
+      "id": "glucose_syrup",
+      "label": { "us": "Glucose syrup", "eu": "Glucose syrup", "uk": "Glucose syrup" },
+      "synonyms": ["corn syrup", "rice syrup"],
+      "group": "sweetener",
+      "added_sugar": true,
+      "allergens": [],
+      "nutrients": { "energy_kcal": 316, "fat_g": 0, "saturates_g": 0, "carbohydrate_g": 79.0, "sugars_g": 50.0, "polyols_g": 0, "fibre_g": 0, "protein_g": 0, "sodium_mg": 10, "calcium_mg": 0, "iron_mg": 0, "potassium_mg": 0, "vitamin_d_ug": 0 }
+    },
+    {
+      "id": "maple_syrup",
+      "label": { "us": "Maple syrup", "eu": "Maple syrup", "uk": "Maple syrup" },
+      "synonyms": [],
+      "group": "sweetener",
+      "added_sugar": true,
+      "allergens": [],
+      "nutrients": { "energy_kcal": 260, "fat_g": 0.1, "saturates_g": 0, "carbohydrate_g": 67.0, "sugars_g": 60.4, "polyols_g": 0, "fibre_g": 0, "protein_g": 0.1, "sodium_mg": 12, "calcium_mg": 102, "iron_mg": 0.1, "potassium_mg": 212, "vitamin_d_ug": 0 }
+    },
+    {
+      "id": "erythritol",
+      "label": { "us": "Erythritol", "eu": "Erythritol", "uk": "Erythritol" },
+      "synonyms": [],
+      "group": "sweetener",
+      "added_sugar": false,
+      "polyol": true,
+      "allergens": [],
+      "nutrients": { "energy_kcal": 0, "fat_g": 0, "saturates_g": 0, "carbohydrate_g": 99.0, "sugars_g": 0, "polyols_g": 99.0, "fibre_g": 0, "protein_g": 0, "sodium_mg": 0, "calcium_mg": 0, "iron_mg": 0, "potassium_mg": 0, "vitamin_d_ug": 0 }
+    },
+    {
+      "id": "whey_protein_isolate",
+      "label": { "us": "Whey protein isolate", "eu": "Whey protein isolate", "uk": "Whey protein isolate" },
+      "synonyms": ["whey", "whey protein", "wpi", "milk protein"],
+      "group": "protein",
+      "added_sugar": false,
+      "allergens": [{ "id": "milk", "detail": "milk" }],
+      "nutrients": { "energy_kcal": 370, "fat_g": 1.0, "saturates_g": 0.5, "carbohydrate_g": 3.0, "sugars_g": 1.0, "polyols_g": 0, "fibre_g": 0, "protein_g": 90.0, "sodium_mg": 300, "calcium_mg": 500, "iron_mg": 1.0, "potassium_mg": 500, "vitamin_d_ug": 0 }
+    },
+    {
+      "id": "pea_protein_isolate",
+      "label": { "us": "Pea protein isolate", "eu": "Pea protein isolate", "uk": "Pea protein isolate" },
+      "synonyms": ["pea protein"],
+      "group": "protein",
+      "added_sugar": false,
+      "allergens": [],
+      "nutrients": { "energy_kcal": 375, "fat_g": 5.0, "saturates_g": 0.8, "carbohydrate_g": 5.0, "sugars_g": 0, "polyols_g": 0, "fibre_g": 5.0, "protein_g": 80.0, "sodium_mg": 900, "calcium_mg": 100, "iron_mg": 9.0, "potassium_mg": 300, "vitamin_d_ug": 0 }
+    },
+    {
+      "id": "soy_protein_isolate",
+      "label": { "us": "Soy protein isolate", "eu": "Soy protein isolate", "uk": "Soy protein isolate" },
+      "synonyms": ["soy protein"],
+      "group": "protein",
+      "added_sugar": false,
+      "allergens": [{ "id": "soy", "detail": "soy" }],
+      "nutrients": { "energy_kcal": 335, "fat_g": 3.4, "saturates_g": 0.5, "carbohydrate_g": 0, "sugars_g": 0, "polyols_g": 0, "fibre_g": 0, "protein_g": 88.0, "sodium_mg": 1000, "calcium_mg": 180, "iron_mg": 15.0, "potassium_mg": 80, "vitamin_d_ug": 0 }
+    },
+    {
+      "id": "egg_white_powder",
+      "label": { "us": "Egg white powder", "eu": "Egg white powder", "uk": "Egg white powder" },
+      "synonyms": ["egg white", "dried egg white", "albumen"],
+      "group": "protein",
+      "added_sugar": false,
+      "allergens": [{ "id": "egg", "detail": "egg" }],
+      "nutrients": { "energy_kcal": 382, "fat_g": 0.4, "saturates_g": 0, "carbohydrate_g": 7.8, "sugars_g": 5.4, "polyols_g": 0, "fibre_g": 0, "protein_g": 81.1, "sodium_mg": 1250, "calcium_mg": 62, "iron_mg": 0.2, "potassium_mg": 1000, "vitamin_d_ug": 0 }
+    },
+    {
+      "id": "milk_powder_skim",
+      "label": { "us": "Nonfat dry milk", "eu": "Skimmed milk powder", "uk": "Skimmed milk powder" },
+      "synonyms": ["skimmed milk powder", "nonfat milk powder", "milk powder"],
+      "group": "dairy",
+      "added_sugar": false,
+      "allergens": [{ "id": "milk", "detail": "milk" }],
+      "nutrients": { "energy_kcal": 362, "fat_g": 0.8, "saturates_g": 0.2, "carbohydrate_g": 52.0, "sugars_g": 52.0, "polyols_g": 0, "fibre_g": 0, "protein_g": 36.0, "sodium_mg": 535, "calcium_mg": 1257, "iron_mg": 0.5, "potassium_mg": 1794, "vitamin_d_ug": 0 }
+    },
+    {
+      "id": "butter",
+      "label": { "us": "Butter", "eu": "Butter", "uk": "Butter" },
+      "synonyms": ["salted butter", "unsalted butter"],
+      "group": "fat",
+      "added_sugar": false,
+      "allergens": [{ "id": "milk", "detail": "milk" }],
+      "nutrients": { "energy_kcal": 717, "fat_g": 81.1, "saturates_g": 51.4, "carbohydrate_g": 0.1, "sugars_g": 0.1, "polyols_g": 0, "fibre_g": 0, "protein_g": 0.9, "sodium_mg": 11, "calcium_mg": 24, "iron_mg": 0, "potassium_mg": 24, "vitamin_d_ug": 1.5 }
+    },
+    {
+      "id": "cream",
+      "label": { "us": "Cream", "eu": "Cream", "uk": "Cream" },
+      "synonyms": ["heavy cream", "double cream"],
+      "group": "dairy",
+      "added_sugar": false,
+      "allergens": [{ "id": "milk", "detail": "milk" }],
+      "nutrients": { "energy_kcal": 340, "fat_g": 36.1, "saturates_g": 22.4, "carbohydrate_g": 2.8, "sugars_g": 2.9, "polyols_g": 0, "fibre_g": 0, "protein_g": 2.1, "sodium_mg": 38, "calcium_mg": 66, "iron_mg": 0, "potassium_mg": 95, "vitamin_d_ug": 0.6 }
+    },
+    {
+      "id": "greek_yogurt",
+      "label": { "us": "Greek yogurt", "eu": "Greek-style yogurt", "uk": "Greek-style yogurt" },
+      "synonyms": ["yogurt", "yoghurt", "strained yogurt"],
+      "group": "dairy",
+      "added_sugar": false,
+      "allergens": [{ "id": "milk", "detail": "milk" }],
+      "nutrients": { "energy_kcal": 73, "fat_g": 2.0, "saturates_g": 1.2, "carbohydrate_g": 4.0, "sugars_g": 4.0, "polyols_g": 0, "fibre_g": 0, "protein_g": 10.0, "sodium_mg": 34, "calcium_mg": 120, "iron_mg": 0, "potassium_mg": 141, "vitamin_d_ug": 0 }
+    },
+    {
+      "id": "milk_whole_liquid",
+      "label": { "us": "Whole milk", "eu": "Whole milk", "uk": "Whole milk" },
+      "synonyms": ["milk", "whole milk"],
+      "group": "dairy",
+      "added_sugar": false,
+      "allergens": [{ "id": "milk", "detail": "milk" }],
+      "nutrients": { "energy_kcal": 61, "fat_g": 3.3, "saturates_g": 1.9, "carbohydrate_g": 4.8, "sugars_g": 5.1, "polyols_g": 0, "fibre_g": 0, "protein_g": 3.2, "sodium_mg": 43, "calcium_mg": 113, "iron_mg": 0, "potassium_mg": 132, "vitamin_d_ug": 0.1 }
+    },
+    {
+      "id": "almond_butter",
+      "label": { "us": "Almond butter", "eu": "Almond butter", "uk": "Almond butter" },
+      "synonyms": ["almond paste", "almonds"],
+      "group": "nut",
+      "added_sugar": false,
+      "allergens": [{ "id": "tree_nut", "detail": "almond" }],
+      "nutrients": { "energy_kcal": 614, "fat_g": 55.5, "saturates_g": 4.7, "carbohydrate_g": 18.8, "sugars_g": 4.4, "polyols_g": 0, "fibre_g": 10.3, "protein_g": 21.0, "sodium_mg": 7, "calcium_mg": 347, "iron_mg": 3.7, "potassium_mg": 748, "vitamin_d_ug": 0 }
+    },
+    {
+      "id": "almond_pieces",
+      "label": { "us": "Almonds", "eu": "Almonds", "uk": "Almonds" },
+      "synonyms": ["almond", "flaked almonds"],
+      "group": "nut",
+      "added_sugar": false,
+      "allergens": [{ "id": "tree_nut", "detail": "almond" }],
+      "nutrients": { "energy_kcal": 579, "fat_g": 49.9, "saturates_g": 3.8, "carbohydrate_g": 21.6, "sugars_g": 4.4, "polyols_g": 0, "fibre_g": 12.5, "protein_g": 21.2, "sodium_mg": 1, "calcium_mg": 269, "iron_mg": 3.7, "potassium_mg": 733, "vitamin_d_ug": 0 }
+    },
+    {
+      "id": "hazelnut_paste",
+      "label": { "us": "Hazelnut paste", "eu": "Hazelnut paste", "uk": "Hazelnut paste" },
+      "synonyms": ["hazelnuts", "hazelnut"],
+      "group": "nut",
+      "added_sugar": false,
+      "allergens": [{ "id": "tree_nut", "detail": "hazelnut" }],
+      "nutrients": { "energy_kcal": 628, "fat_g": 60.8, "saturates_g": 4.5, "carbohydrate_g": 16.7, "sugars_g": 4.3, "polyols_g": 0, "fibre_g": 9.7, "protein_g": 15.0, "sodium_mg": 0, "calcium_mg": 114, "iron_mg": 4.7, "potassium_mg": 680, "vitamin_d_ug": 0 }
+    },
+    {
+      "id": "peanut_butter",
+      "label": { "us": "Peanut butter", "eu": "Peanut butter", "uk": "Peanut butter" },
+      "synonyms": ["peanuts", "peanut"],
+      "group": "nut",
+      "added_sugar": false,
+      "allergens": [{ "id": "peanut", "detail": "peanut" }],
+      "nutrients": { "energy_kcal": 588, "fat_g": 49.9, "saturates_g": 10.3, "carbohydrate_g": 22.3, "sugars_g": 9.2, "polyols_g": 0, "fibre_g": 5.0, "protein_g": 25.1, "sodium_mg": 476, "calcium_mg": 43, "iron_mg": 1.9, "potassium_mg": 649, "vitamin_d_ug": 0 }
+    },
+    {
+      "id": "sesame_tahini",
+      "label": { "us": "Tahini", "eu": "Sesame paste (tahini)", "uk": "Sesame paste (tahini)" },
+      "synonyms": ["sesame", "sesame paste", "tahini"],
+      "group": "seed",
+      "added_sugar": false,
+      "allergens": [{ "id": "sesame", "detail": "sesame" }],
+      "nutrients": { "energy_kcal": 595, "fat_g": 53.8, "saturates_g": 7.5, "carbohydrate_g": 21.2, "sugars_g": 0.5, "polyols_g": 0, "fibre_g": 9.3, "protein_g": 17.0, "sodium_mg": 115, "calcium_mg": 426, "iron_mg": 14.6, "potassium_mg": 414, "vitamin_d_ug": 0 }
+    },
+    {
+      "id": "sunflower_seeds",
+      "label": { "us": "Sunflower seeds", "eu": "Sunflower seeds", "uk": "Sunflower seeds" },
+      "synonyms": ["sunflower seed"],
+      "group": "seed",
+      "added_sugar": false,
+      "allergens": [],
+      "nutrients": { "energy_kcal": 584, "fat_g": 51.5, "saturates_g": 4.5, "carbohydrate_g": 20.0, "sugars_g": 2.6, "polyols_g": 0, "fibre_g": 8.6, "protein_g": 20.8, "sodium_mg": 9, "calcium_mg": 78, "iron_mg": 5.2, "potassium_mg": 645, "vitamin_d_ug": 0 }
+    },
+    {
+      "id": "pumpkin_seeds",
+      "label": { "us": "Pumpkin seeds", "eu": "Pumpkin seeds", "uk": "Pumpkin seeds" },
+      "synonyms": ["pepitas"],
+      "group": "seed",
+      "added_sugar": false,
+      "allergens": [],
+      "nutrients": { "energy_kcal": 559, "fat_g": 49.0, "saturates_g": 8.7, "carbohydrate_g": 10.7, "sugars_g": 1.4, "polyols_g": 0, "fibre_g": 6.0, "protein_g": 30.2, "sodium_mg": 7, "calcium_mg": 46, "iron_mg": 8.8, "potassium_mg": 809, "vitamin_d_ug": 0 }
+    },
+    {
+      "id": "chia_seeds",
+      "label": { "us": "Chia seeds", "eu": "Chia seeds", "uk": "Chia seeds" },
+      "synonyms": ["chia"],
+      "group": "seed",
+      "added_sugar": false,
+      "allergens": [],
+      "nutrients": { "energy_kcal": 486, "fat_g": 30.7, "saturates_g": 3.3, "carbohydrate_g": 42.1, "sugars_g": 0, "polyols_g": 0, "fibre_g": 34.4, "protein_g": 16.5, "sodium_mg": 16, "calcium_mg": 631, "iron_mg": 7.7, "potassium_mg": 407, "vitamin_d_ug": 0 }
+    },
+    {
+      "id": "sunflower_oil",
+      "label": { "us": "Sunflower oil", "eu": "Sunflower oil", "uk": "Sunflower oil" },
+      "synonyms": [],
+      "group": "fat",
+      "added_sugar": false,
+      "allergens": [],
+      "nutrients": { "energy_kcal": 884, "fat_g": 100.0, "saturates_g": 10.3, "carbohydrate_g": 0, "sugars_g": 0, "polyols_g": 0, "fibre_g": 0, "protein_g": 0, "sodium_mg": 0, "calcium_mg": 0, "iron_mg": 0, "potassium_mg": 0, "vitamin_d_ug": 0 }
+    },
+    {
+      "id": "olive_oil",
+      "label": { "us": "Olive oil", "eu": "Olive oil", "uk": "Olive oil" },
+      "synonyms": ["extra virgin olive oil"],
+      "group": "fat",
+      "added_sugar": false,
+      "allergens": [],
+      "nutrients": { "energy_kcal": 884, "fat_g": 100.0, "saturates_g": 13.8, "carbohydrate_g": 0, "sugars_g": 0, "polyols_g": 0, "fibre_g": 0, "protein_g": 0, "sodium_mg": 2, "calcium_mg": 1, "iron_mg": 0.6, "potassium_mg": 1, "vitamin_d_ug": 0 }
+    },
+    {
+      "id": "coconut_oil",
+      "label": { "us": "Coconut oil", "eu": "Coconut oil", "uk": "Coconut oil" },
+      "synonyms": [],
+      "group": "fat",
+      "added_sugar": false,
+      "allergens": [],
+      "nutrients": { "energy_kcal": 862, "fat_g": 100.0, "saturates_g": 86.5, "carbohydrate_g": 0, "sugars_g": 0, "polyols_g": 0, "fibre_g": 0, "protein_g": 0, "sodium_mg": 0, "calcium_mg": 1, "iron_mg": 0, "potassium_mg": 0, "vitamin_d_ug": 0 }
+    },
+    {
+      "id": "mango_puree",
+      "label": { "us": "Mango puree", "eu": "Mango puree", "uk": "Mango puree" },
+      "synonyms": ["mango"],
+      "group": "fruit",
+      "added_sugar": false,
+      "allergens": [],
+      "nutrients": { "energy_kcal": 60, "fat_g": 0.4, "saturates_g": 0.1, "carbohydrate_g": 15.0, "sugars_g": 13.7, "polyols_g": 0, "fibre_g": 1.6, "protein_g": 0.8, "sodium_mg": 1, "calcium_mg": 11, "iron_mg": 0.2, "potassium_mg": 168, "vitamin_d_ug": 0 }
+    },
+    {
+      "id": "passionfruit_puree",
+      "label": { "us": "Passion fruit puree", "eu": "Passion fruit puree", "uk": "Passion fruit puree" },
+      "synonyms": ["passion fruit", "passionfruit"],
+      "group": "fruit",
+      "added_sugar": false,
+      "allergens": [],
+      "nutrients": { "energy_kcal": 51, "fat_g": 0.4, "saturates_g": 0, "carbohydrate_g": 13.0, "sugars_g": 11.0, "polyols_g": 0, "fibre_g": 10.4, "protein_g": 0.8, "sodium_mg": 28, "calcium_mg": 12, "iron_mg": 1.6, "potassium_mg": 348, "vitamin_d_ug": 0 }
+    },
+    {
+      "id": "lime_juice",
+      "label": { "us": "Lime juice", "eu": "Lime juice", "uk": "Lime juice" },
+      "synonyms": ["lime"],
+      "group": "fruit",
+      "added_sugar": false,
+      "allergens": [],
+      "nutrients": { "energy_kcal": 25, "fat_g": 0.1, "saturates_g": 0, "carbohydrate_g": 8.4, "sugars_g": 1.7, "polyols_g": 0, "fibre_g": 0.4, "protein_g": 0.4, "sodium_mg": 1, "calcium_mg": 6, "iron_mg": 0.1, "potassium_mg": 117, "vitamin_d_ug": 0 }
+    },
+    {
+      "id": "dried_apricot",
+      "label": { "us": "Dried apricots", "eu": "Dried apricots", "uk": "Dried apricots" },
+      "synonyms": ["apricots", "dried apricot"],
+      "group": "fruit",
+      "added_sugar": false,
+      "allergens": [{ "id": "sulphites", "detail": "sulphur dioxide" }],
+      "nutrients": { "energy_kcal": 241, "fat_g": 0.5, "saturates_g": 0, "carbohydrate_g": 62.6, "sugars_g": 53.4, "polyols_g": 0, "fibre_g": 7.3, "protein_g": 3.4, "sodium_mg": 10, "calcium_mg": 55, "iron_mg": 2.7, "potassium_mg": 1162, "vitamin_d_ug": 0, "so2_mg_per_kg": 2000 }
+    },
+    {
+      "id": "apple_puree",
+      "label": { "us": "Apple puree", "eu": "Apple puree", "uk": "Apple puree" },
+      "synonyms": ["apple", "applesauce"],
+      "group": "fruit",
+      "added_sugar": false,
+      "allergens": [],
+      "nutrients": { "energy_kcal": 43, "fat_g": 0.1, "saturates_g": 0, "carbohydrate_g": 11.3, "sugars_g": 9.4, "polyols_g": 0, "fibre_g": 2.0, "protein_g": 0.2, "sodium_mg": 1, "calcium_mg": 4, "iron_mg": 0.1, "potassium_mg": 74, "vitamin_d_ug": 0 }
+    },
+    {
+      "id": "tomato_paste",
+      "label": { "us": "Tomato paste", "eu": "Tomato paste", "uk": "Tomato paste" },
+      "synonyms": ["tomato", "tomatoes"],
+      "group": "vegetable",
+      "added_sugar": false,
+      "allergens": [],
+      "nutrients": { "energy_kcal": 82, "fat_g": 0.5, "saturates_g": 0.1, "carbohydrate_g": 18.9, "sugars_g": 12.2, "polyols_g": 0, "fibre_g": 4.1, "protein_g": 4.3, "sodium_mg": 59, "calcium_mg": 36, "iron_mg": 2.98, "potassium_mg": 1014, "vitamin_d_ug": 0 }
+    },
+    {
+      "id": "onion_powder",
+      "label": { "us": "Onion powder", "eu": "Onion powder", "uk": "Onion powder" },
+      "synonyms": ["onion"],
+      "group": "vegetable",
+      "added_sugar": false,
+      "allergens": [],
+      "nutrients": { "energy_kcal": 341, "fat_g": 0.5, "saturates_g": 0.1, "carbohydrate_g": 79.1, "sugars_g": 37.4, "polyols_g": 0, "fibre_g": 15.2, "protein_g": 10.4, "sodium_mg": 73, "calcium_mg": 257, "iron_mg": 1.5, "potassium_mg": 1622, "vitamin_d_ug": 0 }
+    },
+    {
+      "id": "celery_powder",
+      "label": { "us": "Celery powder", "eu": "Celery powder", "uk": "Celery powder" },
+      "synonyms": ["celery", "celery seed"],
+      "group": "vegetable",
+      "added_sugar": false,
+      "allergens": [{ "id": "celery", "detail": "celery" }],
+      "nutrients": { "energy_kcal": 362, "fat_g": 3.0, "saturates_g": 0.8, "carbohydrate_g": 63.0, "sugars_g": 35.0, "polyols_g": 0, "fibre_g": 38.0, "protein_g": 11.0, "sodium_mg": 1000, "calcium_mg": 400, "iron_mg": 6.0, "potassium_mg": 2600, "vitamin_d_ug": 0 }
+    },
+    {
+      "id": "lentil_red_dry",
+      "label": { "us": "Red lentils", "eu": "Red lentils", "uk": "Red lentils" },
+      "synonyms": ["lentils", "red lentil"],
+      "group": "pulse",
+      "added_sugar": false,
+      "allergens": [],
+      "nutrients": { "energy_kcal": 358, "fat_g": 1.1, "saturates_g": 0.2, "carbohydrate_g": 63.4, "sugars_g": 2.0, "polyols_g": 0, "fibre_g": 10.7, "protein_g": 25.0, "sodium_mg": 6, "calcium_mg": 56, "iron_mg": 7.5, "potassium_mg": 955, "vitamin_d_ug": 0 }
+    },
+    {
+      "id": "chickpea_flour",
+      "label": { "us": "Chickpea flour", "eu": "Chickpea flour", "uk": "Chickpea flour" },
+      "synonyms": ["gram flour", "besan"],
+      "group": "pulse",
+      "added_sugar": false,
+      "allergens": [],
+      "nutrients": { "energy_kcal": 387, "fat_g": 6.7, "saturates_g": 0.7, "carbohydrate_g": 57.8, "sugars_g": 10.3, "polyols_g": 0, "fibre_g": 10.8, "protein_g": 22.4, "sodium_mg": 64, "calcium_mg": 45, "iron_mg": 4.9, "potassium_mg": 846, "vitamin_d_ug": 0 }
+    },
+    {
+      "id": "cocoa_powder",
+      "label": { "us": "Cocoa powder", "eu": "Cocoa powder", "uk": "Cocoa powder" },
+      "synonyms": ["cocoa", "cacao"],
+      "group": "flavour",
+      "added_sugar": false,
+      "allergens": [],
+      "nutrients": { "energy_kcal": 228, "fat_g": 13.7, "saturates_g": 8.1, "carbohydrate_g": 57.9, "sugars_g": 1.8, "polyols_g": 0, "fibre_g": 33.2, "protein_g": 19.6, "sodium_mg": 21, "calcium_mg": 128, "iron_mg": 13.9, "potassium_mg": 1524, "vitamin_d_ug": 0 }
+    },
+    {
+      "id": "vanilla_extract",
+      "label": { "us": "Vanilla extract", "eu": "Vanilla extract", "uk": "Vanilla extract" },
+      "synonyms": ["vanilla"],
+      "group": "flavour",
+      "added_sugar": false,
+      "allergens": [],
+      "nutrients": { "energy_kcal": 288, "fat_g": 0.1, "saturates_g": 0, "carbohydrate_g": 12.7, "sugars_g": 12.7, "polyols_g": 0, "fibre_g": 0, "protein_g": 0.1, "sodium_mg": 9, "calcium_mg": 11, "iron_mg": 0.1, "potassium_mg": 148, "vitamin_d_ug": 0 }
+    },
+    {
+      "id": "chicory_inulin",
+      "label": { "us": "Chicory root fibre", "eu": "Chicory root fibre", "uk": "Chicory root fibre" },
+      "synonyms": ["inulin", "chicory fibre"],
+      "group": "fibre",
+      "added_sugar": false,
+      "allergens": [],
+      "nutrients": { "energy_kcal": 200, "fat_g": 0, "saturates_g": 0, "carbohydrate_g": 95.0, "sugars_g": 5.0, "polyols_g": 0, "fibre_g": 90.0, "protein_g": 0, "sodium_mg": 0, "calcium_mg": 0, "iron_mg": 0, "potassium_mg": 0, "vitamin_d_ug": 0 }
+    },
+    {
+      "id": "salt",
+      "label": { "us": "Salt", "eu": "Salt", "uk": "Salt" },
+      "synonyms": ["sea salt", "sodium chloride"],
+      "group": "seasoning",
+      "added_sugar": false,
+      "allergens": [],
+      "nutrients": { "energy_kcal": 0, "fat_g": 0, "saturates_g": 0, "carbohydrate_g": 0, "sugars_g": 0, "polyols_g": 0, "fibre_g": 0, "protein_g": 0, "sodium_mg": 38758, "calcium_mg": 24, "iron_mg": 0.3, "potassium_mg": 8, "vitamin_d_ug": 0 }
+    },
+    {
+      "id": "soy_lecithin",
+      "label": { "us": "Soy lecithin", "eu": "Soy lecithin", "uk": "Soy lecithin" },
+      "synonyms": ["lecithin", "emulsifier"],
+      "group": "additive",
+      "added_sugar": false,
+      "allergens": [{ "id": "soy", "detail": "soy" }],
+      "nutrients": { "energy_kcal": 763, "fat_g": 90.0, "saturates_g": 15.0, "carbohydrate_g": 5.0, "sugars_g": 0, "polyols_g": 0, "fibre_g": 0, "protein_g": 0, "sodium_mg": 0, "calcium_mg": 0, "iron_mg": 0, "potassium_mg": 0, "vitamin_d_ug": 0 }
+    },
+    {
+      "id": "sunflower_lecithin",
+      "label": { "us": "Sunflower lecithin", "eu": "Sunflower lecithin", "uk": "Sunflower lecithin" },
+      "synonyms": ["lecithin (sunflower)"],
+      "group": "additive",
+      "added_sugar": false,
+      "allergens": [],
+      "nutrients": { "energy_kcal": 763, "fat_g": 90.0, "saturates_g": 12.0, "carbohydrate_g": 5.0, "sugars_g": 0, "polyols_g": 0, "fibre_g": 0, "protein_g": 0, "sodium_mg": 0, "calcium_mg": 0, "iron_mg": 0, "potassium_mg": 0, "vitamin_d_ug": 0 }
+    },
+    {
+      "id": "mustard_powder",
+      "label": { "us": "Mustard powder", "eu": "Mustard powder", "uk": "Mustard powder" },
+      "synonyms": ["mustard", "mustard seed"],
+      "group": "seasoning",
+      "added_sugar": false,
+      "allergens": [{ "id": "mustard", "detail": "mustard" }],
+      "nutrients": { "energy_kcal": 508, "fat_g": 36.2, "saturates_g": 1.9, "carbohydrate_g": 34.9, "sugars_g": 6.8, "polyols_g": 0, "fibre_g": 12.2, "protein_g": 24.9, "sodium_mg": 13, "calcium_mg": 266, "iron_mg": 9.2, "potassium_mg": 738, "vitamin_d_ug": 0 }
+    },
+    {
+      "id": "fish_sauce",
+      "label": { "us": "Fish sauce", "eu": "Fish sauce", "uk": "Fish sauce" },
+      "synonyms": ["anchovy sauce"],
+      "group": "seasoning",
+      "added_sugar": false,
+      "allergens": [{ "id": "fish", "detail": "anchovy" }],
+      "nutrients": { "energy_kcal": 35, "fat_g": 0, "saturates_g": 0, "carbohydrate_g": 3.6, "sugars_g": 3.6, "polyols_g": 0, "fibre_g": 0, "protein_g": 5.1, "sodium_mg": 7851, "calcium_mg": 43, "iron_mg": 0.8, "potassium_mg": 288, "vitamin_d_ug": 0 }
+    },
+    {
+      "id": "shrimp_powder",
+      "label": { "us": "Shrimp powder", "eu": "Shrimp powder", "uk": "Shrimp powder" },
+      "synonyms": ["shrimp", "prawn"],
+      "group": "seafood",
+      "added_sugar": false,
+      "allergens": [{ "id": "crustacean", "detail": "shrimp" }],
+      "nutrients": { "energy_kcal": 300, "fat_g": 5.0, "saturates_g": 1.0, "carbohydrate_g": 10.0, "sugars_g": 0, "polyols_g": 0, "fibre_g": 0, "protein_g": 70.0, "sodium_mg": 1500, "calcium_mg": 200, "iron_mg": 3.0, "potassium_mg": 600, "vitamin_d_ug": 0 }
+    },
+    {
+      "id": "lupin_flour",
+      "label": { "us": "Lupin flour", "eu": "Lupin flour", "uk": "Lupin flour" },
+      "synonyms": ["lupin"],
+      "group": "pulse",
+      "added_sugar": false,
+      "allergens": [{ "id": "lupin", "detail": "lupin" }],
+      "nutrients": { "energy_kcal": 371, "fat_g": 9.7, "saturates_g": 1.2, "carbohydrate_g": 40.0, "sugars_g": 0, "polyols_g": 0, "fibre_g": 18.9, "protein_g": 40.0, "sodium_mg": 15, "calcium_mg": 176, "iron_mg": 4.4, "potassium_mg": 1010, "vitamin_d_ug": 0 }
+    },
+    {
+      "id": "sodium_bicarbonate",
+      "label": { "us": "Sodium bicarbonate", "eu": "Sodium bicarbonate", "uk": "Sodium bicarbonate" },
+      "synonyms": ["baking soda", "bicarbonate of soda"],
+      "group": "additive",
+      "added_sugar": false,
+      "allergens": [],
+      "nutrients": { "energy_kcal": 0, "fat_g": 0, "saturates_g": 0, "carbohydrate_g": 0, "sugars_g": 0, "polyols_g": 0, "fibre_g": 0, "protein_g": 0, "sodium_mg": 27360, "calcium_mg": 0, "iron_mg": 0, "potassium_mg": 0, "vitamin_d_ug": 0 }
+    },
+    {
+      "id": "spice_blend",
+      "label": { "us": "Spice blend", "eu": "Spice blend", "uk": "Spice blend" },
+      "synonyms": ["spices", "cumin", "coriander", "paprika"],
+      "group": "seasoning",
+      "added_sugar": false,
+      "allergens": [],
+      "nutrients": { "energy_kcal": 350, "fat_g": 10.0, "saturates_g": 2.0, "carbohydrate_g": 60.0, "sugars_g": 5.0, "polyols_g": 0, "fibre_g": 20.0, "protein_g": 10.0, "sodium_mg": 50, "calcium_mg": 300, "iron_mg": 20.0, "potassium_mg": 1500, "vitamin_d_ug": 0 }
+    },
+    {
+      "id": "water",
+      "label": { "us": "Water", "eu": "Water", "uk": "Water" },
+      "synonyms": [],
+      "group": "other",
+      "added_sugar": false,
+      "allergens": [],
+      "nutrients": { "energy_kcal": 0, "fat_g": 0, "saturates_g": 0, "carbohydrate_g": 0, "sugars_g": 0, "polyols_g": 0, "fibre_g": 0, "protein_g": 0, "sodium_mg": 0, "calcium_mg": 0, "iron_mg": 0, "potassium_mg": 0, "vitamin_d_ug": 0 }
+    }
+  ]
+}

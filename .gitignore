@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+demo/frames/
+*.mp4.bak
+/tmp/
+*.log
+.DS_Store
+records/*.json

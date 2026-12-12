@@ -1,0 +1,58 @@
+{
+  "market": "us",
+  "version": "2026.12",
+  "title": "United States — FDA food labelling",
+  "authority": "21 CFR Part 101",
+  "language": "en",
+  "nutrition_basis": "per_serving",
+  "serving": {
+    "racc_g": 40.0,
+    "racc_by_category": {
+      "snack_bar": 40.0, "cereal_bar": 40.0, "yogurt": 170.0, "soup": 245.0,
+      "cereal": 40.0, "confectionery": 30.0, "cheese": 30.0, "bread": 50.0, "beverage": 240.0
+    },
+    "citation": "21 CFR 101.12(b), reference amounts customarily consumed: snack bars (40 g), yogurt (170 g), soups (245 g). Serving size is the RACC for the product category, expressed with a household measure where one is customary."
+  },
+  "nutrition_rows": ["energy", "total_fat", "saturated_fat", "sodium", "total_carbohydrate", "dietary_fiber", "total_sugars", "added_sugars", "protein", "vitamin_d", "calcium", "iron", "potassium"],
+  "daily_values": {
+    "total_fat": 78, "saturated_fat": 20, "sodium": 2300, "total_carbohydrate": 275,
+    "dietary_fiber": 28, "added_sugars": 50, "protein": 50,
+    "vitamin_d": 20, "calcium": 1300, "iron": 18, "potassium": 4700
+  },
+  "daily_values_citation": "21 CFR 101.9(c)(8)(iv); FDA 2020 Daily Values",
+  "claims": [
+    {"id":"us.high_fiber","text":"High fiber","synonyms":["high fibre","rich in fibre","rich in fiber","excellent source of fiber","excellent source of fibre"],"basis":"per_racc","nutrient":"fibre_g","op":">=","threshold":5.6,"citation":"21 CFR 101.54(b): 'high' means 20% or more of the Daily Value per RACC. Fibre DV is 28 g, so 20% = 5.6 g."},
+    {"id":"us.good_source_fiber","text":"Good source of fiber","synonyms":["good source of fibre","source of fibre"],"basis":"per_racc","nutrient":"fibre_g","op":">=","threshold":2.8,"citation":"21 CFR 101.54(b)(1): 'good source' means 10–19% of the Daily Value per RACC; 10% of 28 g = 2.8 g."},
+    {"id":"us.high_protein","text":"High protein","synonyms":["rich in protein","excellent source of protein"],"basis":"per_racc","nutrient":"protein_g","op":">=","threshold":10.0,"citation":"21 CFR 101.54(b): 'high' means 20% or more of the Daily Value per RACC. Protein DV is 50 g, so 20% = 10 g."},
+    {"id":"us.good_source_protein","text":"Good source of protein","synonyms":["source of protein"],"basis":"per_racc","nutrient":"protein_g","op":">=","threshold":5.0,"citation":"21 CFR 101.54(b)(1): 'good source' means 10–19% of the Daily Value per RACC; 10% of 50 g = 5 g."},
+    {"id":"us.low_fat","text":"Low fat","synonyms":["low in fat"],"basis":"per_racc","nutrient":"fat_g","op":"<=","threshold":3.0,"citation":"21 CFR 101.62(b)(2): 'low fat' means 3 g or less of total fat per RACC."},
+    {"id":"us.fat_free","text":"Fat free","synonyms":["nonfat","no fat"],"basis":"per_racc","nutrient":"fat_g","op":"<","threshold":0.5,"citation":"21 CFR 101.62(b)(1): 'fat free' means less than 0.5 g of total fat per RACC."},
+    {"id":"us.low_sodium","text":"Low sodium","synonyms":["low in sodium"],"basis":"per_racc","nutrient":"sodium_mg","op":"<=","threshold":140,"citation":"21 CFR 101.61(b)(4): 'low sodium' means 140 mg or less of sodium per RACC."},
+    {"id":"us.sodium_free","text":"Sodium free","synonyms":["no sodium"],"basis":"per_racc","nutrient":"sodium_mg","op":"<","threshold":5,"citation":"21 CFR 101.61(b)(1): 'sodium free' means less than 5 mg of sodium per RACC."},
+    {"id":"us.low_calorie","text":"Low calorie","synonyms":["low cal"],"basis":"per_racc","nutrient":"energy_kcal","op":"<=","threshold":40,"citation":"21 CFR 101.60(b)(2): 'low calorie' means 40 calories or less per RACC."},
+    {"id":"us.calorie_free","text":"Calorie free","synonyms":["zero calorie","no calories"],"basis":"per_racc","nutrient":"energy_kcal","op":"<","threshold":5,"citation":"21 CFR 101.60(b)(1): 'calorie free' means fewer than 5 calories per RACC."},
+    {"id":"us.sugar_free","text":"Sugar free","synonyms":["no sugar","zero sugar"],"basis":"per_racc","nutrient":"sugars_g","op":"<","threshold":0.5,"citation":"21 CFR 101.60(c)(1): 'sugar free' means less than 0.5 g of sugars per RACC."},
+    {"id":"us.no_added_sugar","text":"No added sugar","synonyms":["no added sugars","without added sugar"],"basis":"absolute","nutrient":"added_sugars_g","op":"==","threshold":0,"citation":"21 CFR 101.60(c) and the FDA added sugars labelling rule: a 'no added sugars' statement must be truthful and not misleading; added sugars are declared separately on the Nutrition Facts label."},
+    {"id":"us.gluten_free","text":"Gluten free","synonyms":["no gluten","gluten-free"],"status":"unverified","requires":"A gluten-free claim requires the finished food to contain less than 20 ppm gluten and to contain no ingredient that is a gluten-containing grain. That can only be established with a supplier certificate and a laboratory result for each lot (21 CFR 101.91).","citation":"21 CFR 101.91(a)(3)(i); 21 CFR 101.91(c)."},
+    {"id":"us.reduced_sugar","text":"Reduced sugar","synonyms":["less sugar","reduced sugars"],"status":"unverified","requires":"A 'reduced' claim requires a reference product and a documented 25% reduction in the nutrient (21 CFR 101.60(c)(4)). No reference product is supplied with this formulation.","citation":"21 CFR 101.60(c)(4)."}
+  ],
+  "unsupported_claim_terms": ["natural", "superfood", "clean", "detox", "wholesome", "artisan"],
+  "required_fields": [
+    {"id":"product_name","label":"Statement of identity","citation":"21 CFR 101.3","severity":"critical"},
+    {"id":"net_quantity","label":"Net quantity of contents (metric and US customary)","citation":"21 CFR 101.7","severity":"critical"},
+    {"id":"ingredient_list","label":"Ingredient list in descending order of predominance","citation":"21 CFR 101.4(a)(1)","severity":"critical"},
+    {"id":"allergen_statement","label":"'Contains' statement naming each major food allergen","citation":"21 CFR 101.4(a)(1); FALCPA section 203","severity":"critical"},
+    {"id":"nutrition_panel","label":"Nutrition Facts panel","citation":"21 CFR 101.9","severity":"critical"},
+    {"id":"business_name","label":"Name and place of business of the manufacturer, packer or distributor","citation":"21 CFR 101.5","severity":"major"},
+    {"id":"storage","label":"Storage or handling statement where needed","citation":"21 CFR 101.105","severity":"minor"},
+    {"id":"country_of_origin","label":"Country of origin if imported","citation":"19 CFR 134.11","severity":"major"}
+  ],
+  "citations": {
+    "ingredient_order": "21 CFR 101.4(a)(1) — ingredients must be listed by common name in descending order of predominance by weight",
+    "allergen_emphasis": "21 CFR 101.4(a)(1) — the 'Contains' statement is the US mechanism; emphasis within the ingredient list is optional",
+    "nutrition_rounding": "21 CFR 101.9(c) — rounding rules for each nutrient",
+    "serving_size": "21 CFR 101.9(b) and 101.12 — serving size is the RACC",
+    "net_quantity_format": "21 CFR 101.7(b) — metric followed by US customary (e.g. '45 g (1.6 oz)')",
+    "claims": "21 CFR 101.54 (protein, fibre), 101.60 (calories, sugars), 101.61 (sodium), 101.62 (fat), 101.91 (gluten)"
+  }
+}

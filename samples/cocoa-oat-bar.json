@@ -1,0 +1,36 @@
+{
+  "product": {
+    "name": "Cocoa Oat Bar",
+    "brand": "Fernhill Foods",
+    "category": "snack_bar",
+    "serving_grams": 45,
+    "serving_description": "1 bar",
+    "servings_per_package": 1,
+    "package_grams": 45,
+    "claims": ["High fibre", "Source of protein", "Gluten free"],
+    "may_contain": ["peanuts", "tree nuts"],
+    "business_name": "Fernhill Foods Ltd",
+    "business_address": "Unit 4, 12 Mill Lane, Manchester M4 6AZ, United Kingdom",
+    "addresses": {
+      "us": "Fernhill Foods Inc., 2200 Harbor Street, Oakland, CA 94607, United States",
+      "eu": "Fernhill Foods Europe BV, Keizersgracht 120, 1015 CW Amsterdam, Netherlands",
+      "uk": "Unit 4, 12 Mill Lane, Manchester M4 6AZ, United Kingdom"
+    },
+    "storage": "Store in a cool, dry place away from direct sunlight.",
+    "best_before": "Best before: see base of pack",
+    "origin": "Made in the United Kingdom"
+  },
+  "ingredients": [
+    { "id": "rolled_oats", "grams": 24.0 },
+    { "id": "date_paste", "grams": 10.0 },
+    { "id": "whey_protein_isolate", "grams": 7.0 },
+    { "id": "almond_butter", "grams": 5.0 },
+    { "id": "cocoa_powder", "grams": 3.0 },
+    { "id": "honey", "grams": 3.0 },
+    { "id": "sunflower_oil", "grams": 1.5 },
+    { "id": "soy_lecithin", "grams": 0.3 },
+    { "id": "salt", "grams": 0.2 }
+  ],
+  "process": { "moisture_loss_pct": 16.67 },
+  "evidence": {}
+}

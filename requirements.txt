@@ -1,0 +1,2 @@
+# ShelfReady has no runtime dependencies. This file exists for platforms that
+# require one; tests also use only the standard library.
