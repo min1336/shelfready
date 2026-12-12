@@ -19,6 +19,8 @@ from . import api, labels, rulepacks
 from .models import Formulation
 
 STATIC_DIR = Path(__file__).resolve().parent / "web"
+DEMO_DIR = Path(__file__).resolve().parent.parent / "demo"
+DEMO_TYPES = {".mp4": "video/mp4", ".webm": "video/webm", ".txt": "text/plain; charset=utf-8"}
 _STORE: dict[str, dict[str, Any]] = {}
 _TTL = 60 * 60 * 6
 
@@ -403,6 +405,14 @@ class Handler(BaseHTTPRequestHandler):
                 ctype = {"css": "text/css; charset=utf-8", "js": "application/javascript", "svg": "image/svg+xml"}.get(
                     file.suffix.lstrip("."), "application/octet-stream"
                 )
+                self._send(200, file.read_bytes(), ctype)
+            else:
+                self._send(404, b"not found", "text/plain")
+            return
+        if path.startswith("/demo/"):
+            file = DEMO_DIR / Path(path).name
+            ctype = DEMO_TYPES.get(file.suffix.lower())
+            if ctype and file.exists():
                 self._send(200, file.read_bytes(), ctype)
             else:
                 self._send(404, b"not found", "text/plain")

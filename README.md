@@ -6,7 +6,7 @@ ShelfReady is a specialised AI agent and an MCP server for a job that costs smal
 
 It runs offline, with no API key and no model, and every number in a verdict can be recomputed by hand.
 
-> Run it: `python -m shelfready serve` · Demo video: `demo/shelfready-demo.mp4` · Slides: `presentation/slides.pdf`
+> **Live demo: <https://shelfready-xi.vercel.app>** · Run it: `python -m shelfready serve` · Demo video: <https://shelfready-xi.vercel.app/demo/shelfready-demo.mp4> · Slides: `presentation/slides.pdf`
 > Judge's guide: `docs/JUDGE-GUIDE.md` · Page snapshots (the real server-rendered HTML, open in a browser): `docs/ui-eu.html`, `docs/ui-us.html`, `docs/ui-pack-copy.html`
 
 ```
@@ -63,7 +63,7 @@ A label tool that knows one market cannot answer this. A general-purpose model c
 ## Try it in five minutes
 
 ```bash
-git clone <repo> && cd shelfready
+git clone https://github.com/min1336/shelfready && cd shelfready
 python -m unittest discover -s tests -v      # 48 tests, no dependencies
 python -m shelfready samples
 python -m shelfready check cocoa-oat-bar --show-label
@@ -147,7 +147,7 @@ but needs the provider's own API token, so this run records it and keeps the bui
 
 That is the whole point of the index: an agent that can tell a live tool from a dead one, that probes the endpoint it is about to trust, that keeps the evidence, and that degrades honestly when it cannot call it. If a candidate exposes an open endpoint, the same probe completes the `initialize` handshake and the decision becomes `third_party_ready`, with the server's protocol and capability list recorded. It is a real, tested HTTP integration (`POST /api/v1/resolve`, `GET /api/v1/search` fallback, `initialize` over streamable HTTP), not a logo.
 
-Registering ShelfReady itself in the index is one command once the demo is deployed (`python scripts/wellknown_submit.py --url <deployment>`); the agent card is in `wellknown/agent-card.json`.
+Registering ShelfReady itself in the index is one command once the demo is deployed (`python scripts/wellknown_submit.py --url https://shelfready-xi.vercel.app`); the agent card is in `wellknown/agent-card.json`.
 
 ## Deterministic core, optional model
 
@@ -186,6 +186,9 @@ submission.md          form-ready submission text
 ```
 
 MIT licensed.
+
+* Public repository: <https://github.com/min1336/shelfready>
+* Live demo: <https://shelfready-xi.vercel.app> (health check `<https://shelfready-xi.vercel.app/api/health>`)
 
 ---
 

@@ -47,8 +47,8 @@
     "MCP",
     "deterministic-verification"
   ],
-  "homepage": "",
-  "repository": "",
+  "homepage": "https://shelfready-xi.vercel.app",
+  "repository": "https://github.com/min1336/shelfready",
   "license": "MIT",
   "publisher": {
     "name": "김민혁",
@@ -58,5 +58,5 @@
     "model": "free",
     "note": "Demo instance is free; commercial use replaces reference composition with supplier data."
   },
-  "_note": "Fill homepage and repository after deployment (see SUBMIT-CHECKLIST.md)."
+  "_note": "Deployed demo: https://shelfready-xi.vercel.app (public repository: https://github.com/min1336/shelfready)."
 }

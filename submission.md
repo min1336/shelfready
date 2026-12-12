@@ -75,9 +75,9 @@ Rule packs are a reviewed subset of three regimes, not a legal database. Composi
 
 ### Links
 
-* Repository: `<public GitHub repository>`
-* Live demo: `<deployment URL>` (`python -m shelfready serve`; health check `/api/health`)
-* Demo video: `demo/shelfready-demo.mp4`
+* Repository: https://github.com/min1336/shelfready
+* Live demo: https://shelfready-xi.vercel.app (`python -m shelfready serve` locally; health check `/api/health`)
+* Demo video: https://shelfready-xi.vercel.app/demo/shelfready-demo.mp4 (39 s, 1280×720, generated from real command output)
 * Slides: `presentation/slides.pdf`
 * Judge's 5-minute guide: `docs/JUDGE-GUIDE.md`
 
