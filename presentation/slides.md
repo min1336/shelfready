@@ -84,7 +84,7 @@ A record that fails when the rules change. Rule-pack digests, recipe digest and 
 
 ## 10. Surfaces
 
-One engine, four ways in: CLI, server-rendered web desk, MCP server (11 tools, 3 resources, 2 prompts), Wellknown discovery for capabilities the verifier lacks.
+One engine, four ways in: CLI, server-rendered web desk, MCP server (11 tools, 5 resources, 2 prompts), Wellknown discovery for capabilities the verifier lacks.
 
 ## 11. Business
 

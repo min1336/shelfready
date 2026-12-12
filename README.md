@@ -58,7 +58,7 @@ A label tool that knows one market cannot answer this. A general-purpose model c
 5. **Claim translation.** When a claim fails, it returns the strongest claim of the same family that *does* hold in that market ("high fibre" → "good source of fiber" in the US), with the values that justify it.
 6. **Reformulation search.** Beam search over a curated substitution table, scored by re-running the verifier. It proposes at most three candidates with exact per-100 g deltas; it never asserts a result it has not re-verified.
 7. **Evidence.** A compliance record pins the recipe digest, each rule pack's digest and a hash-chained tool log. Change a rule or a recipe and the record invalidates rather than silently changing the verdict.
-8. **Surfaces.** The same engine is a CLI, a server-rendered web review desk, an MCP server (11 tools, 3 resources, 2 prompts) and an agent.
+8. **Surfaces.** The same engine is a CLI, a server-rendered web review desk, an MCP server (11 tools, 5 resources, 2 prompts) and an agent.
 
 ## Try it in five minutes
 

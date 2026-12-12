@@ -517,7 +517,7 @@ def slide_surfaces(c: canvas.Canvas) -> None:
     items = [
         ("CLI", "check · diff · reformulate · record · verify-record · agent"),
         ("Web", "server-rendered review desk, JSON API, no client framework"),
-        ("MCP", "stdio, protocol 2025-06-18, 11 tools, 3 resources, 2 prompts"),
+        ("MCP", "stdio, protocol 2025-06-18, 11 tools, 5 resources, 2 prompts"),
         ("Wellknown", "discover a tool, probe its MCP handshake, record the evidence, decide"),
     ]
     for head, body in items:

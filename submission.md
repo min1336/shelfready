@@ -57,7 +57,7 @@ python -m shelfready reformulate cocoa-oat-bar \
 * **Python 3.10+, zero runtime dependencies.** No framework, no SDK, no build step.
 * **Rule packs as data**: `rulepacks/{us,eu,uk}.json` hold thresholds, Daily Values, NRVs, required fields and citations, versioned and digest-pinned.
 * **Deterministic core**: mass balance with process loss, Atwater energy with FIC Annex XIV factors, two carbohydrate definitions, FDA rounding ladders, EU precision, allergen derivation, sulphite threshold, QUID, claim evaluation.
-* **MCP server**: stdio JSON-RPC, protocol `2025-06-18`, 11 tools, 3 resources, 2 prompts — the verifier is usable from Claude, Cursor, Codex, VS Code or any orchestrator.
+* **MCP server**: stdio JSON-RPC, protocol `2025-06-18`, 11 tools, 5 resources, 2 prompts — the verifier is usable from Claude, Cursor, Codex, VS Code or any orchestrator.
 * **Agent**: deterministic planner (compute → verify → claim plan → reformulate → re-verify → record). A model is optional, used only for spec-sheet intake and the memo, and cannot change a verdict.
 * **Web review desk**: server-rendered, no client framework, JSON API at `/api/*`.
 * **Wellknown integration**: runtime capability discovery over the live index (`POST /api/v1/resolve`, `GET /api/v1/search` fallback). The agent records what the index observed about a candidate (liveness, last successful handshake, callability) and decides visibly whether to use it or fall back to the bundled deterministic path.

@@ -52,7 +52,7 @@ ShelfReady is a deterministic engine with four thin surfaces. Everything that de
 |---|---|---|
 | CLI | `python -m shelfready <command>` | `check`, `label`, `diff`, `reformulate`, `record`, `verify-record`, `discover`, `agent`, `serve`, `mcp`, `demo` |
 | Web | `python -m shelfready serve` | Server-rendered review desk; JSON API at `/api/*`; no client framework |
-| MCP | `python -m shelfready mcp` | stdio JSON-RPC, protocol `2025-06-18`, 11 tools, 3 resources, 2 prompts |
+| MCP | `python -m shelfready mcp` | stdio JSON-RPC, protocol `2025-06-18`, 11 tools, 5 resources, 2 prompts |
 | Agent | `python -m shelfready agent` | Deterministic planner: compute → verify → claim plan → reformulate → re-verify → record |
 
 All surfaces share `shelfready/tools.py`. `tools.call_tool(name, args)` is the only way a surface reaches the engine, which is what keeps the MCP tool output and the web page identical.
