@@ -6,8 +6,8 @@ ShelfReady is a specialised AI agent and an MCP server for a job that costs smal
 
 It runs offline, with no API key and no model, and every number in a verdict can be recomputed by hand.
 
-> Live demo: `<deployment URL>` · Demo video: `demo/shelfready-demo.mp4` · Slides: `presentation/slides.pdf`
-> Judge's guide: `docs/JUDGE-GUIDE.md` · Static page snapshots (real HTML, open in a browser): `docs/ui-eu.html`, `docs/ui-us.html`, `docs/ui-pack-copy.html`
+> Run it: `python -m shelfready serve` · Demo video: `demo/shelfready-demo.mp4` · Slides: `presentation/slides.pdf`
+> Judge's guide: `docs/JUDGE-GUIDE.md` · Page snapshots (the real server-rendered HTML, open in a browser): `docs/ui-eu.html`, `docs/ui-us.html`, `docs/ui-pack-copy.html`
 
 ```
 $ python -m shelfready check cocoa-oat-bar

@@ -19,7 +19,7 @@ Written before submission, by working through the submission as an adversary. Ke
 
 ## Weaknesses that remain (and why)
 
-1. **No browser screenshot of the web app.** This build environment has no HTML renderer, so the visual artefacts are the cover image, the deck and the *real server-rendered HTML* in `docs/ui-*.html`. Open those files in a browser to see exactly what the app serves. A live URL is in the submission.
+1. **No browser screenshot of the web app.** This build environment has no HTML renderer, so the visual artefacts are the cover image, the deck and the *real server-rendered HTML* in `docs/ui-*.html`. Open those files in a browser to see exactly what the app serves. A deployed URL is listed in `SUBMIT-CHECKLIST.md` step 3 and in the submission once the deployment is live.
 2. **Model paths are not covered by tests.** `llm.py` speaks four provider APIs with `urllib`; without a key it cannot be exercised. The deterministic paths — verifier, solver, MCP, web, records — are all tested. The demo uses the deterministic planner.
 3. **Rule packs are a subset.** Three regimes, prepacked food, no health claims, no vitamin declarations in the EU, no dual-column US panel. `docs/RULES.md` lists exactly what is covered; the packs are data and are meant to be reviewed by a compliance professional.
 4. **Composition is reference data.** A real deployment replaces it with supplier specifications and laboratory results; the engine treats them identically, and the energy cross-check surfaces the difference.
