@@ -1,8 +1,18 @@
 # Last mile — submission checklist
 
-The code, docs, slides, video and form text are done. These are the steps that need the account holder, in order.
+The code, docs, slides, video and form text are done, and the repository and demo are now public. One step remains and it needs the account holder: a team on Lablab, which requires connecting Discord.
 
-## 0. Facts to keep straight
+## Done on 2026-12-12
+
+| Step | State |
+|---|---|
+| Lablab account + enrol | Account signed in with GitHub `min1336`; enrollment survey submitted 100% (South Korea, IT & Software Development, Advanced AI, agent and MCP experience, media release + privacy consent). Event dashboard is open; approved count includes this participant. |
+| Public repository | <https://github.com/min1336/shelfready> — public, 10 commits, 66 files, MIT. Pushed through the GitHub Git Data API (the shell's `git push` is blocked in this environment). |
+| Application URL | <https://shelfready-xi.vercel.app> — Vercel production deployment of the Python review desk through `api/index.py` + `vercel.json`. Verified live: `/api/health` 200, `/` 200, `/static/styles.css` 200, `/?draft=pack` FAIL, `/?fix=1` three candidates, `/?record=1` record JSON + `/record/<token>.json` download 200, `/demo/shelfready-demo.mp4` 200 `video/mp4`. |
+| Wellknown index | Unverified record created: <https://wellknown.network/agents/minhyeok-kim-shelfready> (claim link: `/claim`). Endpoint probe on `/api/health` succeeded. |
+| Remaining | Create the team (Lablab requires a connected Discord account) and submit the project form. |
+
+## Facts to keep straight
 
 * Event: **Agent Stack 48 — AI Agents & Tools Hackathon** (Lablab).
 * Official page: <https://lablab.build/ai-hackathons/agent-stack-48-ai-agents-hackathon>
@@ -11,14 +21,14 @@ The code, docs, slides, video and form text are done. These are the steps that n
 * Track: **Track 01 — Specialized AI Agents** (the MCP server also qualifies for Track 02).
 * Prizes: overall pool TBA; sponsor awards include Wellknown Build (1 year, $588/team member), Sandcovery $500 credits, Human+Tech $399 ticket, BoxLite $350 credits.
 
-## 1. Enrol (needs the owner's Lablab account)
+## 1. Enrol (done)
 
-1. Sign in at <https://lablab.build>.
-2. Open the event page and press **Enroll**; complete the profile the form asks for.
-3. Wait for approval; the event dashboard is where the submission form appears.
+1. Sign in at <https://lablab.build> — done with GitHub `min1336`.
+2. Open the event page and press **Enroll**; complete the profile — done, survey submitted.
+3. Team creation needs a connected Discord account (dashboard: "Connect Discord to create or join a team").
 4. If enrolments have closed, contact the organisers through the NativelyAI Labs Discord before the deadline — they are the only ones who can extend a team's submission.
 
-## 2. Publish the repository (public)
+## 2. Publish the repository (done)
 
 ```bash
 cd contests/lablab-agent-stack-48

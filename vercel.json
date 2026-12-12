@@ -2,7 +2,7 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "functions": {
     "api/index.py": {
-      "includeFiles": "{shelfready,samples,demo,wellknown}/**"
+      "includeFiles": "{shelfready,samples,demo,presentation,wellknown}/**"
     }
   },
   "rewrites": [
