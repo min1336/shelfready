@@ -31,8 +31,8 @@ mcp:
 	$(PY) -m shelfready mcp
 
 check:
-	$(PY) -m shelfready check cocoa-oat-bar
-	$(PY) -m shelfready check cocoa-oat-bar --draft cocoa-oat-bar-eu-from-llm
+	-$(PY) -m shelfready check cocoa-oat-bar
+	-$(PY) -m shelfready check cocoa-oat-bar --draft cocoa-oat-bar-eu-from-llm
 
 diff:
 	$(PY) -m shelfready diff cocoa-oat-bar

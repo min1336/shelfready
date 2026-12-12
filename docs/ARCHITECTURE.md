@@ -68,7 +68,7 @@ Neither path can alter a finding. There is no code path in which a model's outpu
 
 ## Extension points
 
-* **New market**: add `rulepacks/<market>.json` (thresholds, DVs, required fields, claims, citations), extend `MARKETS` and the allergen mapping table. Two markets are parameterised today; the code has no `if market ==` outside taxonomy and panel layout.
+* **New market**: add `rulepacks/<market>.json` (thresholds, DVs, required fields, claims, citations), extend `MARKETS` and the allergen mapping table. All three markets are parameterised the same way; there is no per-market branch outside taxonomy and panel layout.
 * **New ingredient**: add a row to `data/ingredients.json` with composition, label names, synonyms and allergens. Unknown ingredients fail closed with a message telling the operator what to add, rather than being silently skipped.
 * **Supplier data**: replace reference composition with specification values; the engine treats them identically and the energy cross-check will show the difference.
 * **Deeper claims**: the claim rule schema supports `per_100g`, `per_racc`, `energy_pct` and `absolute` bases; adding a new basis is one function.
