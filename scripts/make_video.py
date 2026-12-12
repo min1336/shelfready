@@ -66,6 +66,7 @@ def terminal_frame(
     cursor: bool = True,
     font_size: int = 14,
     line_height: int = 19,
+    caption: str = "",
 ) -> Image.Image:
     import textwrap
 
@@ -97,6 +98,12 @@ def terminal_frame(
     if cursor:
         cy = min(y, window_bottom - 26)
         draw.rectangle([margin + 24, cy + 2, margin + 33, cy + 16], fill=MINT)
+    if caption:
+        cap_font = ImageFont.truetype(F_SANS, 15)
+        text_img = caption
+        while draw.textlength(text_img, font=cap_font) > W - 2 * margin and len(text_img) > 10:
+            text_img = text_img[:-2]
+        draw.text((margin, H - 30), text_img, font=cap_font, fill=(180, 200, 190))
     return img
 
 
@@ -190,16 +197,16 @@ def write_frames() -> int:
     shown = problem_rows[:3] + problem_rows[eur_start : eur_start + 24]
     frames = []
     for count in range(4, len(shown) + 1, 1):
-        frames.append(terminal_frame(shown[:count], "shelfready — verify a model-written label"))
-    frames += [terminal_frame(shown, "shelfready — verify a model-written label")] * 35
+        frames.append(terminal_frame(shown[:count], "shelfready — verify a model-written label", caption="A model wrote this EU label. The verifier recomputes every number and finds the wrong law."))
+    frames += [terminal_frame(shown, "shelfready — verify a model-written label", caption="A model wrote this EU label. The verifier recomputes every number and finds the wrong law.")] * 35
     scenes.append(frames)
 
     # 4. diff
     diff_out = run(["diff", "cocoa-oat-bar"])
     diff_rows = lines_from(diff_out, "python -m shelfready diff cocoa-oat-bar")
     diff_shown = diff_rows[:26]
-    frames = [terminal_frame(diff_shown[:k], "shelfready — one recipe, three labels") for k in range(5, len(diff_shown) + 1)]
-    frames += [terminal_frame(diff_shown, "shelfready — one recipe, three labels")] * 40
+    frames = [terminal_frame(diff_shown[:k], "shelfready — one recipe, three labels", caption="One recipe, three labels, and the reason every differing line differs.") for k in range(5, len(diff_shown) + 1)]
+    frames += [terminal_frame(diff_shown, "shelfready — one recipe, three labels", caption="One recipe, three labels, and the reason every differing line differs.")] * 40
     scenes.append(frames)
 
     # 5. agent
@@ -215,8 +222,9 @@ def write_frames() -> int:
     )
     agent_rows = lines_from(agent_out, "python -m shelfready agent cocoa-oat-bar --remove-allergens milk")
     agent_shown = agent_rows[:24]
-    frames = [terminal_frame(agent_shown[:k], "shelfready — plan, verify, repair, record") for k in range(4, len(agent_shown) + 1)]
-    frames += [terminal_frame(agent_shown, "shelfready — plan, verify, repair, record")] * 45
+    caption = "It drops the claim it cannot prove, finds the smallest lawful change, re-verifies, and issues the record."
+    frames = [terminal_frame(agent_shown[:k], "shelfready — plan, verify, repair, record", caption=caption) for k in range(4, len(agent_shown) + 1)]
+    frames += [terminal_frame(agent_shown, "shelfready — plan, verify, repair, record", caption=caption)] * 45
     scenes.append(frames)
 
     # 6. wellknown
@@ -230,11 +238,12 @@ def write_frames() -> int:
         discovery = capture.read_text(encoding="utf-8").strip()
     discovery_rows = lines_from(discovery, "python -m shelfready discover 'OCR a scanned supplier specification sheet' --probe")
     discovery_shown = discovery_rows
+    caption = "It asks the Wellknown index which OCR tool is alive, probes it, and reports the 401 instead of pretending."
     frames = [
-        terminal_frame(discovery_shown[:k], "shelfready — discover a capability it lacks", font_size=13, line_height=17)
+        terminal_frame(discovery_shown[:k], "shelfready — discover a capability it lacks", font_size=13, line_height=17, caption=caption)
         for k in range(4, len(discovery_shown) + 1)
     ]
-    frames += [terminal_frame(discovery_shown, "shelfready — discover a capability it lacks", font_size=13, line_height=17)] * 40
+    frames += [terminal_frame(discovery_shown, "shelfready — discover a capability it lacks", font_size=13, line_height=17, caption=caption)] * 40
     scenes.append(frames)
 
     # 7. close
