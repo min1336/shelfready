@@ -417,6 +417,13 @@ class Handler(BaseHTTPRequestHandler):
             else:
                 self._send(404, b"not found", "text/plain")
             return
+        if path == "/.well-known/agent-card.json":
+            card = DEMO_DIR.parent / "wellknown" / "agent-card.json"
+            if card.exists():
+                self._send(200, card.read_bytes(), "application/json")
+            else:
+                self._send(404, b"not found", "text/plain")
+            return
         if path == "/api/health":
             self._json({"ok": True, "version": "1.0.0", "markets": rulepacks.markets(), "offline_capable": True})
             return
